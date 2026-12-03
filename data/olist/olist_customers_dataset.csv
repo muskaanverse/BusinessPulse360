@@ -1,0 +1,2501 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+cust_00001,uniq_cust_00001,07547,sao paulo,SP
+cust_00002,uniq_cust_00002,97209,porto alegre,PE
+cust_00003,uniq_cust_00003,61649,sao paulo,SP
+cust_00004,uniq_cust_00004,93277,sao paulo,SP
+cust_00005,uniq_cust_00005,05245,belo horizonte,MG
+cust_00006,uniq_cust_00006,93539,belo horizonte,MG
+cust_00007,uniq_cust_00007,28612,porto alegre,SC
+cust_00008,uniq_cust_00008,35765,porto alegre,DF
+cust_00009,uniq_cust_00009,74510,sao paulo,SP
+cust_00010,uniq_cust_00010,62892,porto alegre,PE
+cust_00011,uniq_cust_00011,20852,porto alegre,PR
+cust_00012,uniq_cust_00012,57426,sao paulo,SP
+cust_00013,uniq_cust_00013,79916,porto alegre,SC
+cust_00014,uniq_cust_00014,96868,belo horizonte,MG
+cust_00015,uniq_cust_00015,24135,porto alegre,GO
+cust_00016,uniq_cust_00016,84831,sao paulo,SP
+cust_00017,uniq_cust_00017,28496,sao paulo,SP
+cust_00018,uniq_cust_00018,11232,porto alegre,PE
+cust_00019,uniq_cust_00019,32987,porto alegre,SC
+cust_00020,uniq_cust_00020,73287,porto alegre,PE
+cust_00021,uniq_cust_00021,30901,porto alegre,PE
+cust_00022,uniq_cust_00022,39978,rio de janeiro,RJ
+cust_00023,uniq_cust_00023,29485,porto alegre,DF
+cust_00024,uniq_cust_00024,68956,porto alegre,BA
+cust_00025,uniq_cust_00025,27921,porto alegre,BA
+cust_00026,uniq_cust_00026,83540,sao paulo,SP
+cust_00027,uniq_cust_00027,17960,porto alegre,GO
+cust_00028,uniq_cust_00028,71330,porto alegre,PR
+cust_00029,uniq_cust_00029,75870,porto alegre,RS
+cust_00030,uniq_cust_00030,51518,porto alegre,PR
+cust_00031,uniq_cust_00031,79745,porto alegre,GO
+cust_00032,uniq_cust_00181,66967,belo horizonte,MG
+cust_00033,uniq_cust_00033,84155,porto alegre,PR
+cust_00034,uniq_cust_00034,56346,sao paulo,SP
+cust_00035,uniq_cust_00035,59538,belo horizonte,MG
+cust_00036,uniq_cust_00036,83309,sao paulo,SP
+cust_00037,uniq_cust_00037,49446,porto alegre,RS
+cust_00038,uniq_cust_00038,56327,porto alegre,PE
+cust_00039,uniq_cust_00039,59570,rio de janeiro,RJ
+cust_00040,uniq_cust_00040,64106,porto alegre,DF
+cust_00041,uniq_cust_00041,77965,sao paulo,SP
+cust_00042,uniq_cust_00042,89210,porto alegre,DF
+cust_00043,uniq_cust_00051,64774,porto alegre,BA
+cust_00044,uniq_cust_00044,28473,sao paulo,SP
+cust_00045,uniq_cust_00045,34331,porto alegre,GO
+cust_00046,uniq_cust_00046,75856,rio de janeiro,RJ
+cust_00047,uniq_cust_00047,27309,porto alegre,SC
+cust_00048,uniq_cust_00297,39485,porto alegre,BA
+cust_00049,uniq_cust_00049,27619,porto alegre,RS
+cust_00050,uniq_cust_00050,15776,sao paulo,SP
+cust_00051,uniq_cust_00051,49698,sao paulo,SP
+cust_00052,uniq_cust_00052,53941,porto alegre,BA
+cust_00053,uniq_cust_00053,38520,porto alegre,SC
+cust_00054,uniq_cust_00054,98544,sao paulo,SP
+cust_00055,uniq_cust_00055,32675,rio de janeiro,RJ
+cust_00056,uniq_cust_00172,43193,porto alegre,GO
+cust_00057,uniq_cust_00057,71791,porto alegre,PE
+cust_00058,uniq_cust_00058,19840,belo horizonte,MG
+cust_00059,uniq_cust_00059,40817,belo horizonte,MG
+cust_00060,uniq_cust_00169,56860,porto alegre,PE
+cust_00061,uniq_cust_00061,39516,sao paulo,SP
+cust_00062,uniq_cust_00112,55950,sao paulo,SP
+cust_00063,uniq_cust_00063,06529,porto alegre,BA
+cust_00064,uniq_cust_00064,21532,porto alegre,BA
+cust_00065,uniq_cust_00243,07809,belo horizonte,MG
+cust_00066,uniq_cust_00066,27930,porto alegre,GO
+cust_00067,uniq_cust_00067,27273,porto alegre,DF
+cust_00068,uniq_cust_00068,13203,rio de janeiro,RJ
+cust_00069,uniq_cust_00069,07556,porto alegre,GO
+cust_00070,uniq_cust_00070,81828,porto alegre,SC
+cust_00071,uniq_cust_00149,98628,belo horizonte,MG
+cust_00072,uniq_cust_00072,69311,rio de janeiro,RJ
+cust_00073,uniq_cust_00073,10614,belo horizonte,MG
+cust_00074,uniq_cust_00074,01701,porto alegre,DF
+cust_00075,uniq_cust_00075,17701,sao paulo,SP
+cust_00076,uniq_cust_00076,34008,porto alegre,GO
+cust_00077,uniq_cust_00077,62957,porto alegre,PR
+cust_00078,uniq_cust_00078,92850,porto alegre,BA
+cust_00079,uniq_cust_00079,25671,porto alegre,DF
+cust_00080,uniq_cust_00080,27022,porto alegre,RS
+cust_00081,uniq_cust_00081,89259,belo horizonte,MG
+cust_00082,uniq_cust_00082,60971,porto alegre,SC
+cust_00083,uniq_cust_00083,82556,porto alegre,PR
+cust_00084,uniq_cust_00084,83192,belo horizonte,MG
+cust_00085,uniq_cust_00085,44300,rio de janeiro,RJ
+cust_00086,uniq_cust_00086,96240,porto alegre,GO
+cust_00087,uniq_cust_00087,08546,sao paulo,SP
+cust_00088,uniq_cust_00088,19840,belo horizonte,MG
+cust_00089,uniq_cust_00089,65859,porto alegre,SC
+cust_00090,uniq_cust_00183,44640,belo horizonte,MG
+cust_00091,uniq_cust_00091,83591,porto alegre,PE
+cust_00092,uniq_cust_00092,12440,belo horizonte,MG
+cust_00093,uniq_cust_00093,56728,belo horizonte,MG
+cust_00094,uniq_cust_00094,51450,belo horizonte,MG
+cust_00095,uniq_cust_00095,79764,rio de janeiro,RJ
+cust_00096,uniq_cust_00096,49550,belo horizonte,MG
+cust_00097,uniq_cust_00097,29430,porto alegre,DF
+cust_00098,uniq_cust_00098,19475,porto alegre,RS
+cust_00099,uniq_cust_00099,70419,porto alegre,PE
+cust_00100,uniq_cust_00100,95110,sao paulo,SP
+cust_00101,uniq_cust_00101,43014,porto alegre,GO
+cust_00102,uniq_cust_00102,95128,porto alegre,GO
+cust_00103,uniq_cust_00103,98755,rio de janeiro,RJ
+cust_00104,uniq_cust_00104,51894,belo horizonte,MG
+cust_00105,uniq_cust_00257,35503,porto alegre,SC
+cust_00106,uniq_cust_00106,60978,porto alegre,GO
+cust_00107,uniq_cust_00107,57226,sao paulo,SP
+cust_00108,uniq_cust_00108,16210,porto alegre,RS
+cust_00109,uniq_cust_00109,65115,rio de janeiro,RJ
+cust_00110,uniq_cust_00110,42020,porto alegre,RS
+cust_00111,uniq_cust_00111,61616,belo horizonte,MG
+cust_00112,uniq_cust_00112,09436,belo horizonte,MG
+cust_00113,uniq_cust_00113,84634,rio de janeiro,RJ
+cust_00114,uniq_cust_00114,50793,sao paulo,SP
+cust_00115,uniq_cust_00115,77534,belo horizonte,MG
+cust_00116,uniq_cust_00116,51667,porto alegre,SC
+cust_00117,uniq_cust_00117,77438,porto alegre,RS
+cust_00118,uniq_cust_00118,78349,belo horizonte,MG
+cust_00119,uniq_cust_00119,87616,porto alegre,RS
+cust_00120,uniq_cust_00120,62461,sao paulo,SP
+cust_00121,uniq_cust_00121,45971,porto alegre,GO
+cust_00122,uniq_cust_00122,07631,rio de janeiro,RJ
+cust_00123,uniq_cust_00123,26237,belo horizonte,MG
+cust_00124,uniq_cust_00124,66830,porto alegre,GO
+cust_00125,uniq_cust_00125,96504,belo horizonte,MG
+cust_00126,uniq_cust_00068,38674,sao paulo,SP
+cust_00127,uniq_cust_00127,14447,porto alegre,PR
+cust_00128,uniq_cust_00128,64581,porto alegre,GO
+cust_00129,uniq_cust_00129,83265,sao paulo,SP
+cust_00130,uniq_cust_00130,21818,porto alegre,PE
+cust_00131,uniq_cust_00131,23172,sao paulo,SP
+cust_00132,uniq_cust_00071,63451,sao paulo,SP
+cust_00133,uniq_cust_00133,06739,porto alegre,SC
+cust_00134,uniq_cust_00134,07971,rio de janeiro,RJ
+cust_00135,uniq_cust_00135,94414,sao paulo,SP
+cust_00136,uniq_cust_00245,34133,sao paulo,SP
+cust_00137,uniq_cust_00137,92420,sao paulo,SP
+cust_00138,uniq_cust_00138,99240,sao paulo,SP
+cust_00139,uniq_cust_00139,75786,porto alegre,PE
+cust_00140,uniq_cust_00187,39914,rio de janeiro,RJ
+cust_00141,uniq_cust_00010,54169,porto alegre,PR
+cust_00142,uniq_cust_00142,02610,porto alegre,BA
+cust_00143,uniq_cust_00143,67771,sao paulo,SP
+cust_00144,uniq_cust_00144,88015,belo horizonte,MG
+cust_00145,uniq_cust_00145,53973,rio de janeiro,RJ
+cust_00146,uniq_cust_00146,02420,sao paulo,SP
+cust_00147,uniq_cust_00159,76512,porto alegre,RS
+cust_00148,uniq_cust_00148,97386,rio de janeiro,RJ
+cust_00149,uniq_cust_00149,70679,porto alegre,PR
+cust_00150,uniq_cust_00150,44187,porto alegre,SC
+cust_00151,uniq_cust_00151,02722,porto alegre,PE
+cust_00152,uniq_cust_00152,41244,porto alegre,RS
+cust_00153,uniq_cust_00153,12428,sao paulo,SP
+cust_00154,uniq_cust_00154,47185,porto alegre,PR
+cust_00155,uniq_cust_00155,19689,porto alegre,PR
+cust_00156,uniq_cust_00156,39797,sao paulo,SP
+cust_00157,uniq_cust_00157,61130,porto alegre,GO
+cust_00158,uniq_cust_00158,54900,porto alegre,PE
+cust_00159,uniq_cust_00159,30424,belo horizonte,MG
+cust_00160,uniq_cust_00160,45011,belo horizonte,MG
+cust_00161,uniq_cust_00161,97301,porto alegre,SC
+cust_00162,uniq_cust_00162,02500,belo horizonte,MG
+cust_00163,uniq_cust_00163,04335,porto alegre,BA
+cust_00164,uniq_cust_00164,92845,belo horizonte,MG
+cust_00165,uniq_cust_00165,86731,porto alegre,BA
+cust_00166,uniq_cust_00166,66660,belo horizonte,MG
+cust_00167,uniq_cust_00167,45708,sao paulo,SP
+cust_00168,uniq_cust_00168,74932,sao paulo,SP
+cust_00169,uniq_cust_00169,99790,porto alegre,BA
+cust_00170,uniq_cust_00170,04110,rio de janeiro,RJ
+cust_00171,uniq_cust_00171,60294,rio de janeiro,RJ
+cust_00172,uniq_cust_00172,94261,porto alegre,DF
+cust_00173,uniq_cust_00173,13834,porto alegre,PE
+cust_00174,uniq_cust_00174,35823,sao paulo,SP
+cust_00175,uniq_cust_00175,59259,sao paulo,SP
+cust_00176,uniq_cust_00176,09007,rio de janeiro,RJ
+cust_00177,uniq_cust_00177,04381,porto alegre,GO
+cust_00178,uniq_cust_00178,33717,porto alegre,PR
+cust_00179,uniq_cust_00179,53878,porto alegre,PR
+cust_00180,uniq_cust_00180,69443,porto alegre,GO
+cust_00181,uniq_cust_00126,01224,belo horizonte,MG
+cust_00182,uniq_cust_00012,28459,rio de janeiro,RJ
+cust_00183,uniq_cust_00183,80443,porto alegre,PE
+cust_00184,uniq_cust_00184,61507,porto alegre,RS
+cust_00185,uniq_cust_00185,95417,sao paulo,SP
+cust_00186,uniq_cust_00186,15771,sao paulo,SP
+cust_00187,uniq_cust_00187,79651,porto alegre,PE
+cust_00188,uniq_cust_00188,48056,porto alegre,GO
+cust_00189,uniq_cust_00189,68114,rio de janeiro,RJ
+cust_00190,uniq_cust_00190,27513,belo horizonte,MG
+cust_00191,uniq_cust_00191,16479,belo horizonte,MG
+cust_00192,uniq_cust_00192,36237,porto alegre,PE
+cust_00193,uniq_cust_00193,35732,porto alegre,RS
+cust_00194,uniq_cust_00194,75697,sao paulo,SP
+cust_00195,uniq_cust_00195,10936,porto alegre,RS
+cust_00196,uniq_cust_00196,89415,belo horizonte,MG
+cust_00197,uniq_cust_00197,07695,belo horizonte,MG
+cust_00198,uniq_cust_00198,10925,sao paulo,SP
+cust_00199,uniq_cust_00199,01495,sao paulo,SP
+cust_00200,uniq_cust_00200,06975,rio de janeiro,RJ
+cust_00201,uniq_cust_00201,52086,porto alegre,SC
+cust_00202,uniq_cust_00202,10435,porto alegre,RS
+cust_00203,uniq_cust_00203,20495,sao paulo,SP
+cust_00204,uniq_cust_00204,61351,sao paulo,SP
+cust_00205,uniq_cust_00205,77002,porto alegre,RS
+cust_00206,uniq_cust_00053,38120,belo horizonte,MG
+cust_00207,uniq_cust_00207,78697,porto alegre,PE
+cust_00208,uniq_cust_00208,20818,sao paulo,SP
+cust_00209,uniq_cust_00209,06553,rio de janeiro,RJ
+cust_00210,uniq_cust_00210,35742,porto alegre,DF
+cust_00211,uniq_cust_00211,29756,rio de janeiro,RJ
+cust_00212,uniq_cust_00212,24611,belo horizonte,MG
+cust_00213,uniq_cust_00213,01501,porto alegre,GO
+cust_00214,uniq_cust_00214,69920,sao paulo,SP
+cust_00215,uniq_cust_00079,02070,belo horizonte,MG
+cust_00216,uniq_cust_00216,58658,rio de janeiro,RJ
+cust_00217,uniq_cust_00217,20515,porto alegre,RS
+cust_00218,uniq_cust_00218,81645,sao paulo,SP
+cust_00219,uniq_cust_00154,42951,rio de janeiro,RJ
+cust_00220,uniq_cust_00220,03673,belo horizonte,MG
+cust_00221,uniq_cust_00221,72946,rio de janeiro,RJ
+cust_00222,uniq_cust_00222,14832,porto alegre,RS
+cust_00223,uniq_cust_00223,54527,porto alegre,DF
+cust_00224,uniq_cust_00224,29610,belo horizonte,MG
+cust_00225,uniq_cust_00225,63205,sao paulo,SP
+cust_00226,uniq_cust_00226,14293,porto alegre,BA
+cust_00227,uniq_cust_00227,57805,porto alegre,BA
+cust_00228,uniq_cust_00228,22671,porto alegre,DF
+cust_00229,uniq_cust_00229,56960,sao paulo,SP
+cust_00230,uniq_cust_00230,30820,porto alegre,BA
+cust_00231,uniq_cust_00231,11578,sao paulo,SP
+cust_00232,uniq_cust_00232,78061,rio de janeiro,RJ
+cust_00233,uniq_cust_00233,50787,sao paulo,SP
+cust_00234,uniq_cust_00234,78315,sao paulo,SP
+cust_00235,uniq_cust_00235,82895,porto alegre,GO
+cust_00236,uniq_cust_00236,72868,belo horizonte,MG
+cust_00237,uniq_cust_00237,59636,porto alegre,BA
+cust_00238,uniq_cust_00238,67843,rio de janeiro,RJ
+cust_00239,uniq_cust_00239,42053,porto alegre,RS
+cust_00240,uniq_cust_00240,38425,porto alegre,PR
+cust_00241,uniq_cust_00241,08357,porto alegre,BA
+cust_00242,uniq_cust_00242,22213,sao paulo,SP
+cust_00243,uniq_cust_00243,79070,porto alegre,RS
+cust_00244,uniq_cust_00244,63356,sao paulo,SP
+cust_00245,uniq_cust_00245,66768,sao paulo,SP
+cust_00246,uniq_cust_00246,85889,belo horizonte,MG
+cust_00247,uniq_cust_00247,68668,porto alegre,PR
+cust_00248,uniq_cust_00248,96033,sao paulo,SP
+cust_00249,uniq_cust_00249,88036,rio de janeiro,RJ
+cust_00250,uniq_cust_00250,78122,porto alegre,SC
+cust_00251,uniq_cust_00251,54489,sao paulo,SP
+cust_00252,uniq_cust_00252,28608,porto alegre,GO
+cust_00253,uniq_cust_00253,94955,sao paulo,SP
+cust_00254,uniq_cust_00254,89162,sao paulo,SP
+cust_00255,uniq_cust_00255,56116,porto alegre,RS
+cust_00256,uniq_cust_00256,24417,porto alegre,SC
+cust_00257,uniq_cust_00199,56162,sao paulo,SP
+cust_00258,uniq_cust_00258,69755,porto alegre,GO
+cust_00259,uniq_cust_00259,12323,porto alegre,SC
+cust_00260,uniq_cust_00260,34176,porto alegre,DF
+cust_00261,uniq_cust_00261,01948,porto alegre,DF
+cust_00262,uniq_cust_00262,09866,sao paulo,SP
+cust_00263,uniq_cust_00263,39159,sao paulo,SP
+cust_00264,uniq_cust_00264,90932,rio de janeiro,RJ
+cust_00265,uniq_cust_00265,79505,porto alegre,RS
+cust_00266,uniq_cust_00266,40916,porto alegre,PR
+cust_00267,uniq_cust_00267,64618,porto alegre,RS
+cust_00268,uniq_cust_00268,75051,sao paulo,SP
+cust_00269,uniq_cust_00269,54539,porto alegre,PE
+cust_00270,uniq_cust_00270,62240,rio de janeiro,RJ
+cust_00271,uniq_cust_00271,16083,porto alegre,PR
+cust_00272,uniq_cust_00272,04960,rio de janeiro,RJ
+cust_00273,uniq_cust_00273,37844,sao paulo,SP
+cust_00274,uniq_cust_00274,16374,sao paulo,SP
+cust_00275,uniq_cust_00275,68969,porto alegre,PR
+cust_00276,uniq_cust_00276,45157,rio de janeiro,RJ
+cust_00277,uniq_cust_00277,07264,porto alegre,DF
+cust_00278,uniq_cust_00278,23360,porto alegre,BA
+cust_00279,uniq_cust_00279,80757,rio de janeiro,RJ
+cust_00280,uniq_cust_00280,28208,porto alegre,SC
+cust_00281,uniq_cust_00281,85914,sao paulo,SP
+cust_00282,uniq_cust_00282,73211,belo horizonte,MG
+cust_00283,uniq_cust_00283,29202,porto alegre,RS
+cust_00284,uniq_cust_00284,56458,porto alegre,GO
+cust_00285,uniq_cust_00263,49244,belo horizonte,MG
+cust_00286,uniq_cust_00286,07081,belo horizonte,MG
+cust_00287,uniq_cust_00287,10382,porto alegre,PR
+cust_00288,uniq_cust_00288,55975,belo horizonte,MG
+cust_00289,uniq_cust_00289,92722,porto alegre,DF
+cust_00290,uniq_cust_00290,24201,porto alegre,GO
+cust_00291,uniq_cust_00291,10636,rio de janeiro,RJ
+cust_00292,uniq_cust_00292,30458,sao paulo,SP
+cust_00293,uniq_cust_00293,95757,sao paulo,SP
+cust_00294,uniq_cust_00294,16955,porto alegre,DF
+cust_00295,uniq_cust_00295,50805,porto alegre,PE
+cust_00296,uniq_cust_00296,80858,porto alegre,PE
+cust_00297,uniq_cust_00297,34158,porto alegre,RS
+cust_00298,uniq_cust_00298,70553,porto alegre,RS
+cust_00299,uniq_cust_00299,47272,porto alegre,RS
+cust_00300,uniq_cust_00300,89943,porto alegre,PR
+cust_00301,uniq_cust_00301,35249,porto alegre,PE
+cust_00302,uniq_cust_00302,21106,rio de janeiro,RJ
+cust_00303,uniq_cust_00303,35026,porto alegre,RS
+cust_00304,uniq_cust_00304,39649,porto alegre,GO
+cust_00305,uniq_cust_00305,73833,rio de janeiro,RJ
+cust_00306,uniq_cust_00306,53605,belo horizonte,MG
+cust_00307,uniq_cust_00061,12863,porto alegre,PE
+cust_00308,uniq_cust_00308,90041,belo horizonte,MG
+cust_00309,uniq_cust_00309,40081,porto alegre,DF
+cust_00310,uniq_cust_00310,83185,porto alegre,RS
+cust_00311,uniq_cust_00311,06813,belo horizonte,MG
+cust_00312,uniq_cust_00277,63359,porto alegre,DF
+cust_00313,uniq_cust_00313,74897,rio de janeiro,RJ
+cust_00314,uniq_cust_00314,02526,belo horizonte,MG
+cust_00315,uniq_cust_00315,10491,porto alegre,GO
+cust_00316,uniq_cust_00316,52516,porto alegre,GO
+cust_00317,uniq_cust_00317,16773,porto alegre,GO
+cust_00318,uniq_cust_00318,71261,porto alegre,GO
+cust_00319,uniq_cust_00319,62300,porto alegre,GO
+cust_00320,uniq_cust_00320,54352,belo horizonte,MG
+cust_00321,uniq_cust_00321,36598,porto alegre,DF
+cust_00322,uniq_cust_00322,05509,porto alegre,PE
+cust_00323,uniq_cust_00323,12721,porto alegre,DF
+cust_00324,uniq_cust_00324,75469,porto alegre,GO
+cust_00325,uniq_cust_00325,66030,porto alegre,RS
+cust_00326,uniq_cust_00326,95532,porto alegre,DF
+cust_00327,uniq_cust_00327,43361,porto alegre,PR
+cust_00328,uniq_cust_00328,89519,belo horizonte,MG
+cust_00329,uniq_cust_00329,09004,sao paulo,SP
+cust_00330,uniq_cust_00330,87517,belo horizonte,MG
+cust_00331,uniq_cust_00213,21544,porto alegre,GO
+cust_00332,uniq_cust_00332,65927,porto alegre,SC
+cust_00333,uniq_cust_00333,05982,sao paulo,SP
+cust_00334,uniq_cust_00046,42235,belo horizonte,MG
+cust_00335,uniq_cust_00335,95773,belo horizonte,MG
+cust_00336,uniq_cust_00336,17893,sao paulo,SP
+cust_00337,uniq_cust_00337,47713,porto alegre,SC
+cust_00338,uniq_cust_00338,33633,sao paulo,SP
+cust_00339,uniq_cust_00339,80423,belo horizonte,MG
+cust_00340,uniq_cust_00340,84990,porto alegre,GO
+cust_00341,uniq_cust_00341,74233,rio de janeiro,RJ
+cust_00342,uniq_cust_00342,25451,porto alegre,DF
+cust_00343,uniq_cust_00343,71180,sao paulo,SP
+cust_00344,uniq_cust_00344,32661,porto alegre,GO
+cust_00345,uniq_cust_00345,94829,rio de janeiro,RJ
+cust_00346,uniq_cust_00346,08974,porto alegre,GO
+cust_00347,uniq_cust_00347,30759,porto alegre,SC
+cust_00348,uniq_cust_00348,35290,porto alegre,BA
+cust_00349,uniq_cust_00349,10553,sao paulo,SP
+cust_00350,uniq_cust_00350,19849,sao paulo,SP
+cust_00351,uniq_cust_00351,09477,sao paulo,SP
+cust_00352,uniq_cust_00352,16593,porto alegre,BA
+cust_00353,uniq_cust_00353,59100,porto alegre,SC
+cust_00354,uniq_cust_00354,05299,porto alegre,RS
+cust_00355,uniq_cust_00355,73375,porto alegre,PR
+cust_00356,uniq_cust_00356,83696,rio de janeiro,RJ
+cust_00357,uniq_cust_00357,53159,porto alegre,RS
+cust_00358,uniq_cust_00358,30904,porto alegre,BA
+cust_00359,uniq_cust_00359,50946,sao paulo,SP
+cust_00360,uniq_cust_00360,68125,sao paulo,SP
+cust_00361,uniq_cust_00361,81797,porto alegre,RS
+cust_00362,uniq_cust_00362,78105,porto alegre,GO
+cust_00363,uniq_cust_00363,55697,rio de janeiro,RJ
+cust_00364,uniq_cust_00364,26197,rio de janeiro,RJ
+cust_00365,uniq_cust_00365,13133,belo horizonte,MG
+cust_00366,uniq_cust_00366,11481,porto alegre,BA
+cust_00367,uniq_cust_00367,87656,sao paulo,SP
+cust_00368,uniq_cust_00368,68695,porto alegre,GO
+cust_00369,uniq_cust_00369,39163,porto alegre,BA
+cust_00370,uniq_cust_00370,51407,porto alegre,SC
+cust_00371,uniq_cust_00371,65306,rio de janeiro,RJ
+cust_00372,uniq_cust_00372,02368,porto alegre,RS
+cust_00373,uniq_cust_00373,64299,porto alegre,GO
+cust_00374,uniq_cust_00374,95106,porto alegre,PE
+cust_00375,uniq_cust_00375,24909,porto alegre,PR
+cust_00376,uniq_cust_00376,38706,rio de janeiro,RJ
+cust_00377,uniq_cust_00377,46614,rio de janeiro,RJ
+cust_00378,uniq_cust_00378,94996,porto alegre,BA
+cust_00379,uniq_cust_00379,56065,porto alegre,PE
+cust_00380,uniq_cust_00380,21911,porto alegre,DF
+cust_00381,uniq_cust_00381,66073,belo horizonte,MG
+cust_00382,uniq_cust_00042,60889,porto alegre,GO
+cust_00383,uniq_cust_00383,11764,porto alegre,DF
+cust_00384,uniq_cust_00244,66644,belo horizonte,MG
+cust_00385,uniq_cust_00385,97855,porto alegre,PE
+cust_00386,uniq_cust_00386,39726,belo horizonte,MG
+cust_00387,uniq_cust_00387,60801,sao paulo,SP
+cust_00388,uniq_cust_00388,26180,sao paulo,SP
+cust_00389,uniq_cust_00389,11505,porto alegre,SC
+cust_00390,uniq_cust_00390,10400,belo horizonte,MG
+cust_00391,uniq_cust_00391,56326,belo horizonte,MG
+cust_00392,uniq_cust_00392,24708,rio de janeiro,RJ
+cust_00393,uniq_cust_00393,67072,rio de janeiro,RJ
+cust_00394,uniq_cust_00394,08006,porto alegre,RS
+cust_00395,uniq_cust_00395,93283,porto alegre,SC
+cust_00396,uniq_cust_00396,87916,porto alegre,BA
+cust_00397,uniq_cust_00397,69314,sao paulo,SP
+cust_00398,uniq_cust_00398,39484,porto alegre,SC
+cust_00399,uniq_cust_00399,99496,rio de janeiro,RJ
+cust_00400,uniq_cust_00400,90578,belo horizonte,MG
+cust_00401,uniq_cust_00401,65461,sao paulo,SP
+cust_00402,uniq_cust_00402,04793,porto alegre,BA
+cust_00403,uniq_cust_00403,63517,porto alegre,SC
+cust_00404,uniq_cust_00404,19345,porto alegre,PE
+cust_00405,uniq_cust_00405,45739,porto alegre,PE
+cust_00406,uniq_cust_00406,40368,sao paulo,SP
+cust_00407,uniq_cust_00407,91859,belo horizonte,MG
+cust_00408,uniq_cust_00408,28703,porto alegre,BA
+cust_00409,uniq_cust_00409,77462,porto alegre,PR
+cust_00410,uniq_cust_00410,01423,porto alegre,PR
+cust_00411,uniq_cust_00411,78002,porto alegre,RS
+cust_00412,uniq_cust_00412,40109,sao paulo,SP
+cust_00413,uniq_cust_00413,92971,rio de janeiro,RJ
+cust_00414,uniq_cust_00414,09158,sao paulo,SP
+cust_00415,uniq_cust_00415,26107,sao paulo,SP
+cust_00416,uniq_cust_00416,74615,porto alegre,BA
+cust_00417,uniq_cust_00417,18957,rio de janeiro,RJ
+cust_00418,uniq_cust_00418,09790,porto alegre,RS
+cust_00419,uniq_cust_00419,40409,rio de janeiro,RJ
+cust_00420,uniq_cust_00420,10626,porto alegre,RS
+cust_00421,uniq_cust_00421,08842,porto alegre,GO
+cust_00422,uniq_cust_00422,35924,belo horizonte,MG
+cust_00423,uniq_cust_00423,75022,porto alegre,GO
+cust_00424,uniq_cust_00035,47395,porto alegre,BA
+cust_00425,uniq_cust_00425,83700,belo horizonte,MG
+cust_00426,uniq_cust_00426,03595,porto alegre,PR
+cust_00427,uniq_cust_00427,03846,porto alegre,PE
+cust_00428,uniq_cust_00428,82464,rio de janeiro,RJ
+cust_00429,uniq_cust_00429,69211,sao paulo,SP
+cust_00430,uniq_cust_00430,99698,porto alegre,PE
+cust_00431,uniq_cust_00239,63158,porto alegre,DF
+cust_00432,uniq_cust_00001,68100,porto alegre,PR
+cust_00433,uniq_cust_00433,78100,sao paulo,SP
+cust_00434,uniq_cust_00434,20762,porto alegre,PE
+cust_00435,uniq_cust_00435,14105,sao paulo,SP
+cust_00436,uniq_cust_00436,27615,sao paulo,SP
+cust_00437,uniq_cust_00437,63355,rio de janeiro,RJ
+cust_00438,uniq_cust_00438,70376,rio de janeiro,RJ
+cust_00439,uniq_cust_00439,84852,porto alegre,DF
+cust_00440,uniq_cust_00440,19386,porto alegre,BA
+cust_00441,uniq_cust_00441,07466,sao paulo,SP
+cust_00442,uniq_cust_00442,80246,porto alegre,PR
+cust_00443,uniq_cust_00443,36883,porto alegre,DF
+cust_00444,uniq_cust_00444,80489,sao paulo,SP
+cust_00445,uniq_cust_00445,35983,sao paulo,SP
+cust_00446,uniq_cust_00446,52349,belo horizonte,MG
+cust_00447,uniq_cust_00447,62755,porto alegre,GO
+cust_00448,uniq_cust_00448,70621,sao paulo,SP
+cust_00449,uniq_cust_00449,39674,porto alegre,PR
+cust_00450,uniq_cust_00450,81674,rio de janeiro,RJ
+cust_00451,uniq_cust_00451,38494,porto alegre,RS
+cust_00452,uniq_cust_00452,82182,sao paulo,SP
+cust_00453,uniq_cust_00453,49681,belo horizonte,MG
+cust_00454,uniq_cust_00454,32631,belo horizonte,MG
+cust_00455,uniq_cust_00455,22749,porto alegre,PE
+cust_00456,uniq_cust_00456,21229,sao paulo,SP
+cust_00457,uniq_cust_00457,38724,porto alegre,SC
+cust_00458,uniq_cust_00458,74128,belo horizonte,MG
+cust_00459,uniq_cust_00459,87480,sao paulo,SP
+cust_00460,uniq_cust_00460,02769,porto alegre,DF
+cust_00461,uniq_cust_00461,60478,porto alegre,PE
+cust_00462,uniq_cust_00462,57099,sao paulo,SP
+cust_00463,uniq_cust_00463,87202,porto alegre,RS
+cust_00464,uniq_cust_00464,01958,porto alegre,GO
+cust_00465,uniq_cust_00164,31124,porto alegre,PR
+cust_00466,uniq_cust_00466,48871,rio de janeiro,RJ
+cust_00467,uniq_cust_00467,19444,porto alegre,RS
+cust_00468,uniq_cust_00171,50743,belo horizonte,MG
+cust_00469,uniq_cust_00469,04084,porto alegre,PR
+cust_00470,uniq_cust_00470,77451,porto alegre,GO
+cust_00471,uniq_cust_00471,92284,belo horizonte,MG
+cust_00472,uniq_cust_00472,36522,porto alegre,BA
+cust_00473,uniq_cust_00473,40869,porto alegre,SC
+cust_00474,uniq_cust_00474,81592,rio de janeiro,RJ
+cust_00475,uniq_cust_00475,30835,belo horizonte,MG
+cust_00476,uniq_cust_00476,26505,sao paulo,SP
+cust_00477,uniq_cust_00477,87971,porto alegre,PR
+cust_00478,uniq_cust_00478,23127,porto alegre,RS
+cust_00479,uniq_cust_00479,12258,sao paulo,SP
+cust_00480,uniq_cust_00480,78629,belo horizonte,MG
+cust_00481,uniq_cust_00481,59097,porto alegre,PE
+cust_00482,uniq_cust_00482,55754,belo horizonte,MG
+cust_00483,uniq_cust_00483,58970,sao paulo,SP
+cust_00484,uniq_cust_00484,83221,belo horizonte,MG
+cust_00485,uniq_cust_00485,85418,porto alegre,PE
+cust_00486,uniq_cust_00486,07183,porto alegre,PE
+cust_00487,uniq_cust_00487,48016,sao paulo,SP
+cust_00488,uniq_cust_00488,36477,porto alegre,RS
+cust_00489,uniq_cust_00489,96819,sao paulo,SP
+cust_00490,uniq_cust_00490,68841,porto alegre,PR
+cust_00491,uniq_cust_00491,18939,rio de janeiro,RJ
+cust_00492,uniq_cust_00492,44196,sao paulo,SP
+cust_00493,uniq_cust_00493,95564,belo horizonte,MG
+cust_00494,uniq_cust_00494,08014,rio de janeiro,RJ
+cust_00495,uniq_cust_00495,13349,sao paulo,SP
+cust_00496,uniq_cust_00164,37708,porto alegre,PR
+cust_00497,uniq_cust_00497,06074,sao paulo,SP
+cust_00498,uniq_cust_00498,31612,rio de janeiro,RJ
+cust_00499,uniq_cust_00499,23620,belo horizonte,MG
+cust_00500,uniq_cust_00500,58934,rio de janeiro,RJ
+cust_00501,uniq_cust_00501,90127,porto alegre,RS
+cust_00502,uniq_cust_00502,65282,rio de janeiro,RJ
+cust_00503,uniq_cust_00503,42221,porto alegre,DF
+cust_00504,uniq_cust_00504,11617,belo horizonte,MG
+cust_00505,uniq_cust_00505,41002,porto alegre,PE
+cust_00506,uniq_cust_00506,24127,belo horizonte,MG
+cust_00507,uniq_cust_00507,38547,porto alegre,RS
+cust_00508,uniq_cust_00508,53335,porto alegre,PE
+cust_00509,uniq_cust_00509,88790,porto alegre,PE
+cust_00510,uniq_cust_00510,07198,belo horizonte,MG
+cust_00511,uniq_cust_00511,65495,sao paulo,SP
+cust_00512,uniq_cust_00512,56169,belo horizonte,MG
+cust_00513,uniq_cust_00513,90788,porto alegre,GO
+cust_00514,uniq_cust_00514,78648,rio de janeiro,RJ
+cust_00515,uniq_cust_00515,77143,porto alegre,SC
+cust_00516,uniq_cust_00516,41611,porto alegre,PE
+cust_00517,uniq_cust_00517,92096,porto alegre,PR
+cust_00518,uniq_cust_00518,73874,belo horizonte,MG
+cust_00519,uniq_cust_00519,62083,porto alegre,PR
+cust_00520,uniq_cust_00520,35401,porto alegre,GO
+cust_00521,uniq_cust_00521,40508,sao paulo,SP
+cust_00522,uniq_cust_00522,21363,porto alegre,GO
+cust_00523,uniq_cust_00523,52160,rio de janeiro,RJ
+cust_00524,uniq_cust_00524,52313,rio de janeiro,RJ
+cust_00525,uniq_cust_00525,34709,belo horizonte,MG
+cust_00526,uniq_cust_00526,20761,belo horizonte,MG
+cust_00527,uniq_cust_00527,94827,rio de janeiro,RJ
+cust_00528,uniq_cust_00528,80078,belo horizonte,MG
+cust_00529,uniq_cust_00529,72285,sao paulo,SP
+cust_00530,uniq_cust_00530,77175,porto alegre,GO
+cust_00531,uniq_cust_00531,99428,belo horizonte,MG
+cust_00532,uniq_cust_00532,22659,porto alegre,PR
+cust_00533,uniq_cust_00533,71143,porto alegre,PR
+cust_00534,uniq_cust_00534,63645,belo horizonte,MG
+cust_00535,uniq_cust_00535,28395,sao paulo,SP
+cust_00536,uniq_cust_00536,02448,porto alegre,SC
+cust_00537,uniq_cust_00537,23235,porto alegre,PR
+cust_00538,uniq_cust_00538,69423,porto alegre,PR
+cust_00539,uniq_cust_00539,60807,rio de janeiro,RJ
+cust_00540,uniq_cust_00540,98472,sao paulo,SP
+cust_00541,uniq_cust_00541,33926,porto alegre,RS
+cust_00542,uniq_cust_00542,93026,porto alegre,PE
+cust_00543,uniq_cust_00543,81287,porto alegre,BA
+cust_00544,uniq_cust_00544,77499,sao paulo,SP
+cust_00545,uniq_cust_00545,76396,sao paulo,SP
+cust_00546,uniq_cust_00546,35238,porto alegre,PR
+cust_00547,uniq_cust_00547,34227,porto alegre,BA
+cust_00548,uniq_cust_00548,35266,porto alegre,RS
+cust_00549,uniq_cust_00549,79010,porto alegre,RS
+cust_00550,uniq_cust_00550,35664,sao paulo,SP
+cust_00551,uniq_cust_00551,39540,porto alegre,BA
+cust_00552,uniq_cust_00552,94833,sao paulo,SP
+cust_00553,uniq_cust_00553,16029,sao paulo,SP
+cust_00554,uniq_cust_00554,90203,porto alegre,PE
+cust_00555,uniq_cust_00555,40731,rio de janeiro,RJ
+cust_00556,uniq_cust_00556,42189,porto alegre,PE
+cust_00557,uniq_cust_00557,70580,sao paulo,SP
+cust_00558,uniq_cust_00558,47604,sao paulo,SP
+cust_00559,uniq_cust_00559,03046,porto alegre,BA
+cust_00560,uniq_cust_00560,38984,sao paulo,SP
+cust_00561,uniq_cust_00561,61135,rio de janeiro,RJ
+cust_00562,uniq_cust_00562,43046,porto alegre,RS
+cust_00563,uniq_cust_00563,12708,porto alegre,BA
+cust_00564,uniq_cust_00564,44263,sao paulo,SP
+cust_00565,uniq_cust_00565,86416,sao paulo,SP
+cust_00566,uniq_cust_00566,25339,porto alegre,RS
+cust_00567,uniq_cust_00567,60056,sao paulo,SP
+cust_00568,uniq_cust_00568,08421,belo horizonte,MG
+cust_00569,uniq_cust_00569,70963,rio de janeiro,RJ
+cust_00570,uniq_cust_00570,30462,sao paulo,SP
+cust_00571,uniq_cust_00571,94421,rio de janeiro,RJ
+cust_00572,uniq_cust_00572,66020,sao paulo,SP
+cust_00573,uniq_cust_00573,76917,porto alegre,BA
+cust_00574,uniq_cust_00574,16758,sao paulo,SP
+cust_00575,uniq_cust_00575,07930,sao paulo,SP
+cust_00576,uniq_cust_00576,90430,sao paulo,SP
+cust_00577,uniq_cust_00577,28562,rio de janeiro,RJ
+cust_00578,uniq_cust_00578,11838,sao paulo,SP
+cust_00579,uniq_cust_00579,84898,porto alegre,BA
+cust_00580,uniq_cust_00580,15915,porto alegre,DF
+cust_00581,uniq_cust_00581,69520,belo horizonte,MG
+cust_00582,uniq_cust_00582,70400,porto alegre,PE
+cust_00583,uniq_cust_00583,96962,belo horizonte,MG
+cust_00584,uniq_cust_00584,76139,sao paulo,SP
+cust_00585,uniq_cust_00585,03428,porto alegre,GO
+cust_00586,uniq_cust_00586,26514,sao paulo,SP
+cust_00587,uniq_cust_00115,80532,rio de janeiro,RJ
+cust_00588,uniq_cust_00588,02900,porto alegre,PE
+cust_00589,uniq_cust_00589,83582,rio de janeiro,RJ
+cust_00590,uniq_cust_00590,81121,belo horizonte,MG
+cust_00591,uniq_cust_00591,62001,porto alegre,GO
+cust_00592,uniq_cust_00592,47236,porto alegre,PR
+cust_00593,uniq_cust_00593,37528,rio de janeiro,RJ
+cust_00594,uniq_cust_00594,93466,porto alegre,PR
+cust_00595,uniq_cust_00595,52421,sao paulo,SP
+cust_00596,uniq_cust_00596,09410,sao paulo,SP
+cust_00597,uniq_cust_00597,59384,porto alegre,SC
+cust_00598,uniq_cust_00598,85992,belo horizonte,MG
+cust_00599,uniq_cust_00599,83317,sao paulo,SP
+cust_00600,uniq_cust_00600,43465,porto alegre,BA
+cust_00601,uniq_cust_00601,53804,belo horizonte,MG
+cust_00602,uniq_cust_00602,83141,belo horizonte,MG
+cust_00603,uniq_cust_00603,42674,porto alegre,SC
+cust_00604,uniq_cust_00604,03824,porto alegre,PR
+cust_00605,uniq_cust_00605,65723,porto alegre,PR
+cust_00606,uniq_cust_00606,78933,porto alegre,PE
+cust_00607,uniq_cust_00607,20660,porto alegre,DF
+cust_00608,uniq_cust_00608,74304,porto alegre,PR
+cust_00609,uniq_cust_00609,50225,rio de janeiro,RJ
+cust_00610,uniq_cust_00610,45477,rio de janeiro,RJ
+cust_00611,uniq_cust_00611,49995,porto alegre,SC
+cust_00612,uniq_cust_00612,20150,sao paulo,SP
+cust_00613,uniq_cust_00613,69665,sao paulo,SP
+cust_00614,uniq_cust_00614,37028,belo horizonte,MG
+cust_00615,uniq_cust_00615,10748,belo horizonte,MG
+cust_00616,uniq_cust_00616,82479,porto alegre,PE
+cust_00617,uniq_cust_00617,25319,sao paulo,SP
+cust_00618,uniq_cust_00091,23804,porto alegre,PE
+cust_00619,uniq_cust_00619,79499,porto alegre,DF
+cust_00620,uniq_cust_00620,33916,sao paulo,SP
+cust_00621,uniq_cust_00621,97196,belo horizonte,MG
+cust_00622,uniq_cust_00622,53828,porto alegre,PE
+cust_00623,uniq_cust_00623,46572,belo horizonte,MG
+cust_00624,uniq_cust_00624,10268,porto alegre,PE
+cust_00625,uniq_cust_00625,83631,belo horizonte,MG
+cust_00626,uniq_cust_00626,64555,rio de janeiro,RJ
+cust_00627,uniq_cust_00627,67744,rio de janeiro,RJ
+cust_00628,uniq_cust_00628,21157,rio de janeiro,RJ
+cust_00629,uniq_cust_00629,62097,belo horizonte,MG
+cust_00630,uniq_cust_00630,38591,sao paulo,SP
+cust_00631,uniq_cust_00631,55193,porto alegre,DF
+cust_00632,uniq_cust_00632,99834,rio de janeiro,RJ
+cust_00633,uniq_cust_00633,18535,sao paulo,SP
+cust_00634,uniq_cust_00059,74695,rio de janeiro,RJ
+cust_00635,uniq_cust_00635,95114,rio de janeiro,RJ
+cust_00636,uniq_cust_00636,40171,belo horizonte,MG
+cust_00637,uniq_cust_00637,15944,porto alegre,RS
+cust_00638,uniq_cust_00638,66170,porto alegre,DF
+cust_00639,uniq_cust_00639,77038,sao paulo,SP
+cust_00640,uniq_cust_00640,91729,porto alegre,RS
+cust_00641,uniq_cust_00641,08981,rio de janeiro,RJ
+cust_00642,uniq_cust_00642,55074,sao paulo,SP
+cust_00643,uniq_cust_00643,83795,sao paulo,SP
+cust_00644,uniq_cust_00644,47019,sao paulo,SP
+cust_00645,uniq_cust_00645,35337,sao paulo,SP
+cust_00646,uniq_cust_00646,86274,porto alegre,BA
+cust_00647,uniq_cust_00647,17128,porto alegre,PE
+cust_00648,uniq_cust_00648,81951,belo horizonte,MG
+cust_00649,uniq_cust_00649,74587,rio de janeiro,RJ
+cust_00650,uniq_cust_00650,93211,porto alegre,BA
+cust_00651,uniq_cust_00651,63347,rio de janeiro,RJ
+cust_00652,uniq_cust_00652,04465,sao paulo,SP
+cust_00653,uniq_cust_00653,27427,porto alegre,BA
+cust_00654,uniq_cust_00654,36497,sao paulo,SP
+cust_00655,uniq_cust_00655,36145,belo horizonte,MG
+cust_00656,uniq_cust_00656,66100,porto alegre,PE
+cust_00657,uniq_cust_00657,35134,porto alegre,BA
+cust_00658,uniq_cust_00658,66830,sao paulo,SP
+cust_00659,uniq_cust_00659,91454,porto alegre,SC
+cust_00660,uniq_cust_00660,76832,belo horizonte,MG
+cust_00661,uniq_cust_00661,32685,porto alegre,BA
+cust_00662,uniq_cust_00662,90674,belo horizonte,MG
+cust_00663,uniq_cust_00663,93781,porto alegre,RS
+cust_00664,uniq_cust_00664,01648,sao paulo,SP
+cust_00665,uniq_cust_00665,84521,rio de janeiro,RJ
+cust_00666,uniq_cust_00666,94738,porto alegre,BA
+cust_00667,uniq_cust_00667,42707,porto alegre,BA
+cust_00668,uniq_cust_00668,04158,belo horizonte,MG
+cust_00669,uniq_cust_00669,20628,sao paulo,SP
+cust_00670,uniq_cust_00670,54167,belo horizonte,MG
+cust_00671,uniq_cust_00671,31815,belo horizonte,MG
+cust_00672,uniq_cust_00672,29192,porto alegre,PR
+cust_00673,uniq_cust_00197,45469,porto alegre,GO
+cust_00674,uniq_cust_00674,72317,belo horizonte,MG
+cust_00675,uniq_cust_00675,34485,porto alegre,PR
+cust_00676,uniq_cust_00676,82307,porto alegre,PE
+cust_00677,uniq_cust_00677,96714,porto alegre,PE
+cust_00678,uniq_cust_00678,35124,porto alegre,PR
+cust_00679,uniq_cust_00679,29526,belo horizonte,MG
+cust_00680,uniq_cust_00680,71046,belo horizonte,MG
+cust_00681,uniq_cust_00681,40613,sao paulo,SP
+cust_00682,uniq_cust_00682,69832,porto alegre,BA
+cust_00683,uniq_cust_00683,56328,porto alegre,PR
+cust_00684,uniq_cust_00684,98394,sao paulo,SP
+cust_00685,uniq_cust_00276,37168,sao paulo,SP
+cust_00686,uniq_cust_00686,25591,belo horizonte,MG
+cust_00687,uniq_cust_00687,15208,rio de janeiro,RJ
+cust_00688,uniq_cust_00688,16294,porto alegre,PR
+cust_00689,uniq_cust_00689,16468,porto alegre,SC
+cust_00690,uniq_cust_00690,75284,porto alegre,PE
+cust_00691,uniq_cust_00691,74422,porto alegre,RS
+cust_00692,uniq_cust_00692,32703,sao paulo,SP
+cust_00693,uniq_cust_00693,64651,porto alegre,DF
+cust_00694,uniq_cust_00694,26979,rio de janeiro,RJ
+cust_00695,uniq_cust_00695,98318,porto alegre,DF
+cust_00696,uniq_cust_00696,29886,porto alegre,SC
+cust_00697,uniq_cust_00697,85667,porto alegre,GO
+cust_00698,uniq_cust_00224,72945,belo horizonte,MG
+cust_00699,uniq_cust_00699,04567,porto alegre,BA
+cust_00700,uniq_cust_00700,93784,sao paulo,SP
+cust_00701,uniq_cust_00701,02533,porto alegre,PR
+cust_00702,uniq_cust_00702,27912,belo horizonte,MG
+cust_00703,uniq_cust_00703,05464,porto alegre,DF
+cust_00704,uniq_cust_00704,60938,porto alegre,PR
+cust_00705,uniq_cust_00705,88228,sao paulo,SP
+cust_00706,uniq_cust_00706,17974,porto alegre,DF
+cust_00707,uniq_cust_00707,86581,porto alegre,GO
+cust_00708,uniq_cust_00708,89615,porto alegre,GO
+cust_00709,uniq_cust_00709,37194,porto alegre,BA
+cust_00710,uniq_cust_00710,54413,belo horizonte,MG
+cust_00711,uniq_cust_00711,62902,porto alegre,SC
+cust_00712,uniq_cust_00712,62560,belo horizonte,MG
+cust_00713,uniq_cust_00713,51600,sao paulo,SP
+cust_00714,uniq_cust_00714,45070,porto alegre,BA
+cust_00715,uniq_cust_00715,28467,belo horizonte,MG
+cust_00716,uniq_cust_00716,28395,rio de janeiro,RJ
+cust_00717,uniq_cust_00717,97889,porto alegre,RS
+cust_00718,uniq_cust_00718,06354,rio de janeiro,RJ
+cust_00719,uniq_cust_00066,12917,porto alegre,SC
+cust_00720,uniq_cust_00720,90717,porto alegre,SC
+cust_00721,uniq_cust_00721,51050,belo horizonte,MG
+cust_00722,uniq_cust_00722,98034,porto alegre,PE
+cust_00723,uniq_cust_00723,26668,porto alegre,PR
+cust_00724,uniq_cust_00225,30605,porto alegre,SC
+cust_00725,uniq_cust_00725,23359,belo horizonte,MG
+cust_00726,uniq_cust_00726,80391,porto alegre,PR
+cust_00727,uniq_cust_00727,41433,sao paulo,SP
+cust_00728,uniq_cust_00728,90935,porto alegre,RS
+cust_00729,uniq_cust_00729,21673,porto alegre,RS
+cust_00730,uniq_cust_00730,05700,porto alegre,PE
+cust_00731,uniq_cust_00731,61254,porto alegre,DF
+cust_00732,uniq_cust_00732,80313,sao paulo,SP
+cust_00733,uniq_cust_00733,48940,belo horizonte,MG
+cust_00734,uniq_cust_00198,47688,porto alegre,PR
+cust_00735,uniq_cust_00735,03992,sao paulo,SP
+cust_00736,uniq_cust_00736,99185,porto alegre,SC
+cust_00737,uniq_cust_00737,69872,porto alegre,RS
+cust_00738,uniq_cust_00738,28359,porto alegre,DF
+cust_00739,uniq_cust_00739,89834,porto alegre,GO
+cust_00740,uniq_cust_00740,99606,belo horizonte,MG
+cust_00741,uniq_cust_00741,01955,rio de janeiro,RJ
+cust_00742,uniq_cust_00742,69350,porto alegre,DF
+cust_00743,uniq_cust_00743,43044,belo horizonte,MG
+cust_00744,uniq_cust_00744,32451,sao paulo,SP
+cust_00745,uniq_cust_00745,82385,belo horizonte,MG
+cust_00746,uniq_cust_00746,70716,rio de janeiro,RJ
+cust_00747,uniq_cust_00747,55981,porto alegre,SC
+cust_00748,uniq_cust_00748,54930,porto alegre,BA
+cust_00749,uniq_cust_00749,79335,porto alegre,PR
+cust_00750,uniq_cust_00750,85786,porto alegre,PR
+cust_00751,uniq_cust_00751,08453,porto alegre,PE
+cust_00752,uniq_cust_00092,46733,rio de janeiro,RJ
+cust_00753,uniq_cust_00105,77009,rio de janeiro,RJ
+cust_00754,uniq_cust_00754,22314,porto alegre,RS
+cust_00755,uniq_cust_00755,75028,belo horizonte,MG
+cust_00756,uniq_cust_00756,02788,belo horizonte,MG
+cust_00757,uniq_cust_00757,13948,sao paulo,SP
+cust_00758,uniq_cust_00758,08967,belo horizonte,MG
+cust_00759,uniq_cust_00759,33934,belo horizonte,MG
+cust_00760,uniq_cust_00760,29104,porto alegre,PE
+cust_00761,uniq_cust_00761,25655,porto alegre,RS
+cust_00762,uniq_cust_00762,39922,rio de janeiro,RJ
+cust_00763,uniq_cust_00763,99033,porto alegre,PR
+cust_00764,uniq_cust_00764,02247,rio de janeiro,RJ
+cust_00765,uniq_cust_00765,70839,rio de janeiro,RJ
+cust_00766,uniq_cust_00766,48728,rio de janeiro,RJ
+cust_00767,uniq_cust_00767,36617,belo horizonte,MG
+cust_00768,uniq_cust_00768,50858,rio de janeiro,RJ
+cust_00769,uniq_cust_00769,62177,belo horizonte,MG
+cust_00770,uniq_cust_00770,99708,porto alegre,SC
+cust_00771,uniq_cust_00771,44626,sao paulo,SP
+cust_00772,uniq_cust_00772,99882,belo horizonte,MG
+cust_00773,uniq_cust_00773,14423,sao paulo,SP
+cust_00774,uniq_cust_00774,88135,rio de janeiro,RJ
+cust_00775,uniq_cust_00097,12701,porto alegre,DF
+cust_00776,uniq_cust_00776,38126,sao paulo,SP
+cust_00777,uniq_cust_00066,39783,porto alegre,DF
+cust_00778,uniq_cust_00778,23242,porto alegre,PE
+cust_00779,uniq_cust_00779,48527,porto alegre,BA
+cust_00780,uniq_cust_00780,89832,porto alegre,BA
+cust_00781,uniq_cust_00781,59285,porto alegre,GO
+cust_00782,uniq_cust_00782,45926,porto alegre,PR
+cust_00783,uniq_cust_00783,58247,porto alegre,SC
+cust_00784,uniq_cust_00784,50818,rio de janeiro,RJ
+cust_00785,uniq_cust_00785,53956,belo horizonte,MG
+cust_00786,uniq_cust_00786,68259,porto alegre,SC
+cust_00787,uniq_cust_00787,85232,belo horizonte,MG
+cust_00788,uniq_cust_00788,85554,porto alegre,BA
+cust_00789,uniq_cust_00789,56418,porto alegre,GO
+cust_00790,uniq_cust_00790,22861,porto alegre,SC
+cust_00791,uniq_cust_00791,58361,rio de janeiro,RJ
+cust_00792,uniq_cust_00792,04429,porto alegre,GO
+cust_00793,uniq_cust_00793,55080,porto alegre,PR
+cust_00794,uniq_cust_00794,67169,belo horizonte,MG
+cust_00795,uniq_cust_00795,50899,porto alegre,GO
+cust_00796,uniq_cust_00796,45004,rio de janeiro,RJ
+cust_00797,uniq_cust_00797,08895,belo horizonte,MG
+cust_00798,uniq_cust_00798,33446,rio de janeiro,RJ
+cust_00799,uniq_cust_00081,73730,sao paulo,SP
+cust_00800,uniq_cust_00800,89506,porto alegre,PR
+cust_00801,uniq_cust_00801,36386,sao paulo,SP
+cust_00802,uniq_cust_00802,92456,sao paulo,SP
+cust_00803,uniq_cust_00803,50526,porto alegre,RS
+cust_00804,uniq_cust_00804,14178,sao paulo,SP
+cust_00805,uniq_cust_00805,19063,sao paulo,SP
+cust_00806,uniq_cust_00806,35655,porto alegre,DF
+cust_00807,uniq_cust_00807,12414,porto alegre,PR
+cust_00808,uniq_cust_00808,14965,rio de janeiro,RJ
+cust_00809,uniq_cust_00809,25915,sao paulo,SP
+cust_00810,uniq_cust_00810,82350,porto alegre,SC
+cust_00811,uniq_cust_00811,92010,sao paulo,SP
+cust_00812,uniq_cust_00812,63839,porto alegre,PE
+cust_00813,uniq_cust_00813,42827,rio de janeiro,RJ
+cust_00814,uniq_cust_00814,94091,porto alegre,PR
+cust_00815,uniq_cust_00815,99632,sao paulo,SP
+cust_00816,uniq_cust_00816,28564,porto alegre,GO
+cust_00817,uniq_cust_00817,42612,sao paulo,SP
+cust_00818,uniq_cust_00818,04858,porto alegre,BA
+cust_00819,uniq_cust_00819,76693,porto alegre,PE
+cust_00820,uniq_cust_00820,09031,porto alegre,GO
+cust_00821,uniq_cust_00821,80007,belo horizonte,MG
+cust_00822,uniq_cust_00822,05874,sao paulo,SP
+cust_00823,uniq_cust_00823,15889,porto alegre,PE
+cust_00824,uniq_cust_00824,50012,sao paulo,SP
+cust_00825,uniq_cust_00825,01239,porto alegre,DF
+cust_00826,uniq_cust_00826,06455,belo horizonte,MG
+cust_00827,uniq_cust_00827,03955,sao paulo,SP
+cust_00828,uniq_cust_00828,62013,belo horizonte,MG
+cust_00829,uniq_cust_00829,31230,porto alegre,PR
+cust_00830,uniq_cust_00830,98319,porto alegre,PR
+cust_00831,uniq_cust_00831,35205,porto alegre,PE
+cust_00832,uniq_cust_00832,14371,rio de janeiro,RJ
+cust_00833,uniq_cust_00833,03088,porto alegre,RS
+cust_00834,uniq_cust_00834,10354,belo horizonte,MG
+cust_00835,uniq_cust_00835,01848,rio de janeiro,RJ
+cust_00836,uniq_cust_00836,87565,belo horizonte,MG
+cust_00837,uniq_cust_00182,71238,porto alegre,RS
+cust_00838,uniq_cust_00265,70190,sao paulo,SP
+cust_00839,uniq_cust_00839,28437,sao paulo,SP
+cust_00840,uniq_cust_00840,34014,porto alegre,BA
+cust_00841,uniq_cust_00841,68077,sao paulo,SP
+cust_00842,uniq_cust_00842,59030,sao paulo,SP
+cust_00843,uniq_cust_00843,04237,porto alegre,PE
+cust_00844,uniq_cust_00844,20572,sao paulo,SP
+cust_00845,uniq_cust_00845,84673,porto alegre,GO
+cust_00846,uniq_cust_00846,48137,porto alegre,PR
+cust_00847,uniq_cust_00847,84532,belo horizonte,MG
+cust_00848,uniq_cust_00139,81225,sao paulo,SP
+cust_00849,uniq_cust_00849,59773,rio de janeiro,RJ
+cust_00850,uniq_cust_00850,24145,porto alegre,GO
+cust_00851,uniq_cust_00851,12906,sao paulo,SP
+cust_00852,uniq_cust_00852,64233,porto alegre,GO
+cust_00853,uniq_cust_00853,87215,porto alegre,BA
+cust_00854,uniq_cust_00854,57533,sao paulo,SP
+cust_00855,uniq_cust_00855,87514,porto alegre,SC
+cust_00856,uniq_cust_00856,85516,sao paulo,SP
+cust_00857,uniq_cust_00857,80299,porto alegre,PR
+cust_00858,uniq_cust_00858,49481,rio de janeiro,RJ
+cust_00859,uniq_cust_00859,52170,porto alegre,SC
+cust_00860,uniq_cust_00860,30310,porto alegre,SC
+cust_00861,uniq_cust_00861,08146,porto alegre,BA
+cust_00862,uniq_cust_00862,99457,porto alegre,PR
+cust_00863,uniq_cust_00863,88566,sao paulo,SP
+cust_00864,uniq_cust_00864,70343,porto alegre,DF
+cust_00865,uniq_cust_00865,67781,sao paulo,SP
+cust_00866,uniq_cust_00866,49033,porto alegre,DF
+cust_00867,uniq_cust_00867,18244,sao paulo,SP
+cust_00868,uniq_cust_00868,39260,rio de janeiro,RJ
+cust_00869,uniq_cust_00869,89132,sao paulo,SP
+cust_00870,uniq_cust_00870,26180,porto alegre,SC
+cust_00871,uniq_cust_00871,09940,belo horizonte,MG
+cust_00872,uniq_cust_00872,44887,rio de janeiro,RJ
+cust_00873,uniq_cust_00873,09146,porto alegre,GO
+cust_00874,uniq_cust_00874,04784,porto alegre,BA
+cust_00875,uniq_cust_00875,77786,rio de janeiro,RJ
+cust_00876,uniq_cust_00876,20258,sao paulo,SP
+cust_00877,uniq_cust_00877,88551,porto alegre,BA
+cust_00878,uniq_cust_00136,13066,belo horizonte,MG
+cust_00879,uniq_cust_00879,68884,belo horizonte,MG
+cust_00880,uniq_cust_00880,11324,porto alegre,PR
+cust_00881,uniq_cust_00881,63385,belo horizonte,MG
+cust_00882,uniq_cust_00882,61403,belo horizonte,MG
+cust_00883,uniq_cust_00883,23894,porto alegre,BA
+cust_00884,uniq_cust_00884,40887,porto alegre,DF
+cust_00885,uniq_cust_00130,77306,sao paulo,SP
+cust_00886,uniq_cust_00886,33890,porto alegre,PR
+cust_00887,uniq_cust_00887,81723,porto alegre,SC
+cust_00888,uniq_cust_00888,09925,belo horizonte,MG
+cust_00889,uniq_cust_00889,45838,porto alegre,PR
+cust_00890,uniq_cust_00890,81500,sao paulo,SP
+cust_00891,uniq_cust_00891,77731,porto alegre,RS
+cust_00892,uniq_cust_00892,34563,porto alegre,PR
+cust_00893,uniq_cust_00893,49550,belo horizonte,MG
+cust_00894,uniq_cust_00894,58805,belo horizonte,MG
+cust_00895,uniq_cust_00895,63248,sao paulo,SP
+cust_00896,uniq_cust_00896,98606,sao paulo,SP
+cust_00897,uniq_cust_00897,08411,porto alegre,RS
+cust_00898,uniq_cust_00898,41449,porto alegre,SC
+cust_00899,uniq_cust_00151,29696,rio de janeiro,RJ
+cust_00900,uniq_cust_00900,26435,sao paulo,SP
+cust_00901,uniq_cust_00901,16092,rio de janeiro,RJ
+cust_00902,uniq_cust_00270,53487,rio de janeiro,RJ
+cust_00903,uniq_cust_00903,96655,belo horizonte,MG
+cust_00904,uniq_cust_00904,45123,porto alegre,DF
+cust_00905,uniq_cust_00905,15673,rio de janeiro,RJ
+cust_00906,uniq_cust_00906,57700,belo horizonte,MG
+cust_00907,uniq_cust_00907,66213,belo horizonte,MG
+cust_00908,uniq_cust_00908,89057,porto alegre,BA
+cust_00909,uniq_cust_00909,85255,belo horizonte,MG
+cust_00910,uniq_cust_00910,68441,sao paulo,SP
+cust_00911,uniq_cust_00911,18160,belo horizonte,MG
+cust_00912,uniq_cust_00912,62263,belo horizonte,MG
+cust_00913,uniq_cust_00913,12212,porto alegre,BA
+cust_00914,uniq_cust_00914,03541,belo horizonte,MG
+cust_00915,uniq_cust_00915,05188,porto alegre,PE
+cust_00916,uniq_cust_00916,82097,sao paulo,SP
+cust_00917,uniq_cust_00917,83019,porto alegre,GO
+cust_00918,uniq_cust_00918,79203,belo horizonte,MG
+cust_00919,uniq_cust_00919,42002,porto alegre,BA
+cust_00920,uniq_cust_00920,91639,sao paulo,SP
+cust_00921,uniq_cust_00921,35937,belo horizonte,MG
+cust_00922,uniq_cust_00922,36329,rio de janeiro,RJ
+cust_00923,uniq_cust_00923,87425,porto alegre,RS
+cust_00924,uniq_cust_00924,73304,rio de janeiro,RJ
+cust_00925,uniq_cust_00925,01010,sao paulo,SP
+cust_00926,uniq_cust_00926,87782,porto alegre,GO
+cust_00927,uniq_cust_00927,24076,porto alegre,RS
+cust_00928,uniq_cust_00229,85420,sao paulo,SP
+cust_00929,uniq_cust_00929,38956,sao paulo,SP
+cust_00930,uniq_cust_00930,21261,porto alegre,PR
+cust_00931,uniq_cust_00931,20571,porto alegre,PR
+cust_00932,uniq_cust_00932,67602,sao paulo,SP
+cust_00933,uniq_cust_00933,68857,porto alegre,PR
+cust_00934,uniq_cust_00934,94670,porto alegre,PR
+cust_00935,uniq_cust_00935,10714,porto alegre,PR
+cust_00936,uniq_cust_00936,79192,belo horizonte,MG
+cust_00937,uniq_cust_00937,54218,porto alegre,BA
+cust_00938,uniq_cust_00938,68563,porto alegre,RS
+cust_00939,uniq_cust_00939,22445,porto alegre,PR
+cust_00940,uniq_cust_00940,33318,sao paulo,SP
+cust_00941,uniq_cust_00941,24179,porto alegre,BA
+cust_00942,uniq_cust_00942,10214,belo horizonte,MG
+cust_00943,uniq_cust_00943,93784,sao paulo,SP
+cust_00944,uniq_cust_00944,24794,porto alegre,BA
+cust_00945,uniq_cust_00945,61615,porto alegre,RS
+cust_00946,uniq_cust_00946,52223,porto alegre,GO
+cust_00947,uniq_cust_00947,60727,porto alegre,BA
+cust_00948,uniq_cust_00948,89215,belo horizonte,MG
+cust_00949,uniq_cust_00949,10113,porto alegre,RS
+cust_00950,uniq_cust_00950,42612,sao paulo,SP
+cust_00951,uniq_cust_00951,56576,porto alegre,DF
+cust_00952,uniq_cust_00952,87296,sao paulo,SP
+cust_00953,uniq_cust_00953,12898,belo horizonte,MG
+cust_00954,uniq_cust_00035,85407,rio de janeiro,RJ
+cust_00955,uniq_cust_00955,30424,sao paulo,SP
+cust_00956,uniq_cust_00956,07947,porto alegre,GO
+cust_00957,uniq_cust_00957,70221,porto alegre,SC
+cust_00958,uniq_cust_00958,72590,rio de janeiro,RJ
+cust_00959,uniq_cust_00959,34962,rio de janeiro,RJ
+cust_00960,uniq_cust_00960,01100,porto alegre,GO
+cust_00961,uniq_cust_00961,52172,porto alegre,GO
+cust_00962,uniq_cust_00962,68217,porto alegre,PE
+cust_00963,uniq_cust_00963,74318,belo horizonte,MG
+cust_00964,uniq_cust_00964,40324,belo horizonte,MG
+cust_00965,uniq_cust_00965,36562,porto alegre,SC
+cust_00966,uniq_cust_00966,86758,porto alegre,GO
+cust_00967,uniq_cust_00967,12114,rio de janeiro,RJ
+cust_00968,uniq_cust_00968,71781,porto alegre,PR
+cust_00969,uniq_cust_00969,26679,sao paulo,SP
+cust_00970,uniq_cust_00970,52473,porto alegre,DF
+cust_00971,uniq_cust_00971,13349,porto alegre,DF
+cust_00972,uniq_cust_00111,34234,rio de janeiro,RJ
+cust_00973,uniq_cust_00973,62205,sao paulo,SP
+cust_00974,uniq_cust_00974,33628,porto alegre,RS
+cust_00975,uniq_cust_00975,30897,rio de janeiro,RJ
+cust_00976,uniq_cust_00976,37028,porto alegre,SC
+cust_00977,uniq_cust_00977,48203,belo horizonte,MG
+cust_00978,uniq_cust_00978,88985,porto alegre,SC
+cust_00979,uniq_cust_00979,80389,rio de janeiro,RJ
+cust_00980,uniq_cust_00980,42537,porto alegre,BA
+cust_00981,uniq_cust_00981,22844,porto alegre,SC
+cust_00982,uniq_cust_00179,74806,rio de janeiro,RJ
+cust_00983,uniq_cust_00983,41120,sao paulo,SP
+cust_00984,uniq_cust_00984,75410,porto alegre,BA
+cust_00985,uniq_cust_00985,12430,porto alegre,PR
+cust_00986,uniq_cust_00986,46036,belo horizonte,MG
+cust_00987,uniq_cust_00987,27918,porto alegre,PR
+cust_00988,uniq_cust_00988,89324,sao paulo,SP
+cust_00989,uniq_cust_00989,12412,belo horizonte,MG
+cust_00990,uniq_cust_00273,16287,porto alegre,RS
+cust_00991,uniq_cust_00991,19849,sao paulo,SP
+cust_00992,uniq_cust_00992,19129,sao paulo,SP
+cust_00993,uniq_cust_00993,19071,sao paulo,SP
+cust_00994,uniq_cust_00994,15766,rio de janeiro,RJ
+cust_00995,uniq_cust_00995,54075,porto alegre,BA
+cust_00996,uniq_cust_00996,19418,rio de janeiro,RJ
+cust_00997,uniq_cust_00997,29938,rio de janeiro,RJ
+cust_00998,uniq_cust_00998,89603,porto alegre,DF
+cust_00999,uniq_cust_00999,12138,sao paulo,SP
+cust_01000,uniq_cust_00241,22756,porto alegre,PR
+cust_01001,uniq_cust_01001,93610,porto alegre,PE
+cust_01002,uniq_cust_01002,79751,porto alegre,RS
+cust_01003,uniq_cust_01003,27210,sao paulo,SP
+cust_01004,uniq_cust_01004,03811,belo horizonte,MG
+cust_01005,uniq_cust_01005,10424,sao paulo,SP
+cust_01006,uniq_cust_01006,02782,sao paulo,SP
+cust_01007,uniq_cust_01007,88297,porto alegre,DF
+cust_01008,uniq_cust_00054,79684,porto alegre,PE
+cust_01009,uniq_cust_01009,41380,rio de janeiro,RJ
+cust_01010,uniq_cust_00022,23720,porto alegre,PR
+cust_01011,uniq_cust_01011,07958,sao paulo,SP
+cust_01012,uniq_cust_01012,33914,rio de janeiro,RJ
+cust_01013,uniq_cust_01013,52212,porto alegre,PE
+cust_01014,uniq_cust_01014,58338,porto alegre,PR
+cust_01015,uniq_cust_01015,55277,porto alegre,RS
+cust_01016,uniq_cust_01016,17977,rio de janeiro,RJ
+cust_01017,uniq_cust_01017,99398,sao paulo,SP
+cust_01018,uniq_cust_01018,19486,rio de janeiro,RJ
+cust_01019,uniq_cust_01019,60574,sao paulo,SP
+cust_01020,uniq_cust_01020,36621,porto alegre,RS
+cust_01021,uniq_cust_01021,15379,sao paulo,SP
+cust_01022,uniq_cust_01022,12810,belo horizonte,MG
+cust_01023,uniq_cust_01023,55902,porto alegre,DF
+cust_01024,uniq_cust_01024,93579,sao paulo,SP
+cust_01025,uniq_cust_01025,37483,porto alegre,SC
+cust_01026,uniq_cust_01026,27414,porto alegre,GO
+cust_01027,uniq_cust_01027,08418,belo horizonte,MG
+cust_01028,uniq_cust_01028,61044,sao paulo,SP
+cust_01029,uniq_cust_01029,80167,porto alegre,BA
+cust_01030,uniq_cust_01030,26886,porto alegre,PR
+cust_01031,uniq_cust_01031,37714,porto alegre,DF
+cust_01032,uniq_cust_01032,44889,rio de janeiro,RJ
+cust_01033,uniq_cust_01033,06135,porto alegre,SC
+cust_01034,uniq_cust_01034,52027,porto alegre,GO
+cust_01035,uniq_cust_01035,98893,sao paulo,SP
+cust_01036,uniq_cust_00147,82002,porto alegre,PR
+cust_01037,uniq_cust_01037,34159,sao paulo,SP
+cust_01038,uniq_cust_01038,29202,sao paulo,SP
+cust_01039,uniq_cust_01039,54333,sao paulo,SP
+cust_01040,uniq_cust_01040,32641,porto alegre,BA
+cust_01041,uniq_cust_00070,10894,rio de janeiro,RJ
+cust_01042,uniq_cust_01042,16393,porto alegre,RS
+cust_01043,uniq_cust_01043,17437,porto alegre,PE
+cust_01044,uniq_cust_01044,42207,rio de janeiro,RJ
+cust_01045,uniq_cust_01045,26699,porto alegre,RS
+cust_01046,uniq_cust_00186,27264,sao paulo,SP
+cust_01047,uniq_cust_01047,49808,sao paulo,SP
+cust_01048,uniq_cust_01048,51427,belo horizonte,MG
+cust_01049,uniq_cust_01049,14761,porto alegre,PE
+cust_01050,uniq_cust_01050,71356,porto alegre,PE
+cust_01051,uniq_cust_01051,89346,sao paulo,SP
+cust_01052,uniq_cust_01052,02858,rio de janeiro,RJ
+cust_01053,uniq_cust_01053,33820,belo horizonte,MG
+cust_01054,uniq_cust_01054,92703,porto alegre,PE
+cust_01055,uniq_cust_01055,89907,sao paulo,SP
+cust_01056,uniq_cust_01056,82416,porto alegre,BA
+cust_01057,uniq_cust_00277,46390,porto alegre,BA
+cust_01058,uniq_cust_01058,74173,porto alegre,GO
+cust_01059,uniq_cust_01059,70477,porto alegre,SC
+cust_01060,uniq_cust_01060,34886,rio de janeiro,RJ
+cust_01061,uniq_cust_01061,61735,rio de janeiro,RJ
+cust_01062,uniq_cust_01062,57374,rio de janeiro,RJ
+cust_01063,uniq_cust_01063,98388,porto alegre,GO
+cust_01064,uniq_cust_01064,93443,porto alegre,SC
+cust_01065,uniq_cust_00052,43503,porto alegre,RS
+cust_01066,uniq_cust_01066,65469,porto alegre,PR
+cust_01067,uniq_cust_01067,30705,rio de janeiro,RJ
+cust_01068,uniq_cust_01068,87087,porto alegre,PE
+cust_01069,uniq_cust_01069,54871,porto alegre,PE
+cust_01070,uniq_cust_01070,08509,rio de janeiro,RJ
+cust_01071,uniq_cust_01071,81396,sao paulo,SP
+cust_01072,uniq_cust_01072,14908,porto alegre,SC
+cust_01073,uniq_cust_01073,06885,porto alegre,PR
+cust_01074,uniq_cust_01074,09577,porto alegre,PE
+cust_01075,uniq_cust_01075,52945,sao paulo,SP
+cust_01076,uniq_cust_01076,18070,porto alegre,DF
+cust_01077,uniq_cust_01077,09958,belo horizonte,MG
+cust_01078,uniq_cust_01078,03542,sao paulo,SP
+cust_01079,uniq_cust_01079,68948,rio de janeiro,RJ
+cust_01080,uniq_cust_00106,73472,porto alegre,SC
+cust_01081,uniq_cust_01081,76652,porto alegre,SC
+cust_01082,uniq_cust_01082,20555,porto alegre,PE
+cust_01083,uniq_cust_01083,29594,porto alegre,PE
+cust_01084,uniq_cust_00007,70106,porto alegre,PR
+cust_01085,uniq_cust_01085,89420,sao paulo,SP
+cust_01086,uniq_cust_01086,80967,rio de janeiro,RJ
+cust_01087,uniq_cust_01087,53830,belo horizonte,MG
+cust_01088,uniq_cust_01088,58152,porto alegre,GO
+cust_01089,uniq_cust_01089,09275,porto alegre,DF
+cust_01090,uniq_cust_01090,22369,belo horizonte,MG
+cust_01091,uniq_cust_01091,71994,belo horizonte,MG
+cust_01092,uniq_cust_01092,32366,belo horizonte,MG
+cust_01093,uniq_cust_01093,94895,porto alegre,PR
+cust_01094,uniq_cust_01094,39767,rio de janeiro,RJ
+cust_01095,uniq_cust_01095,05080,sao paulo,SP
+cust_01096,uniq_cust_01096,05085,porto alegre,PR
+cust_01097,uniq_cust_01097,67568,porto alegre,PE
+cust_01098,uniq_cust_01098,36670,porto alegre,PR
+cust_01099,uniq_cust_01099,78100,porto alegre,BA
+cust_01100,uniq_cust_01100,41700,porto alegre,GO
+cust_01101,uniq_cust_01101,83634,porto alegre,RS
+cust_01102,uniq_cust_01102,20711,porto alegre,BA
+cust_01103,uniq_cust_01103,79795,rio de janeiro,RJ
+cust_01104,uniq_cust_01104,70825,sao paulo,SP
+cust_01105,uniq_cust_01105,11942,sao paulo,SP
+cust_01106,uniq_cust_01106,91586,porto alegre,RS
+cust_01107,uniq_cust_01107,19877,belo horizonte,MG
+cust_01108,uniq_cust_00287,54799,porto alegre,PR
+cust_01109,uniq_cust_01109,36323,porto alegre,DF
+cust_01110,uniq_cust_01110,54264,porto alegre,PR
+cust_01111,uniq_cust_01111,54194,porto alegre,SC
+cust_01112,uniq_cust_01112,56131,porto alegre,SC
+cust_01113,uniq_cust_01113,84368,rio de janeiro,RJ
+cust_01114,uniq_cust_01114,25288,rio de janeiro,RJ
+cust_01115,uniq_cust_01115,96742,porto alegre,SC
+cust_01116,uniq_cust_01116,25727,belo horizonte,MG
+cust_01117,uniq_cust_00085,36503,porto alegre,PE
+cust_01118,uniq_cust_01118,71100,rio de janeiro,RJ
+cust_01119,uniq_cust_01119,29047,rio de janeiro,RJ
+cust_01120,uniq_cust_01120,62788,belo horizonte,MG
+cust_01121,uniq_cust_01121,04788,sao paulo,SP
+cust_01122,uniq_cust_01122,32876,sao paulo,SP
+cust_01123,uniq_cust_01123,58929,belo horizonte,MG
+cust_01124,uniq_cust_01124,69702,porto alegre,PR
+cust_01125,uniq_cust_00258,13677,porto alegre,DF
+cust_01126,uniq_cust_01126,01648,porto alegre,PR
+cust_01127,uniq_cust_01127,93162,sao paulo,SP
+cust_01128,uniq_cust_01128,38213,porto alegre,SC
+cust_01129,uniq_cust_01129,52964,rio de janeiro,RJ
+cust_01130,uniq_cust_01130,28302,rio de janeiro,RJ
+cust_01131,uniq_cust_01131,83421,belo horizonte,MG
+cust_01132,uniq_cust_00026,20965,porto alegre,DF
+cust_01133,uniq_cust_01133,61484,belo horizonte,MG
+cust_01134,uniq_cust_01134,34813,belo horizonte,MG
+cust_01135,uniq_cust_01135,48334,porto alegre,SC
+cust_01136,uniq_cust_01136,47439,porto alegre,PE
+cust_01137,uniq_cust_01137,09212,porto alegre,SC
+cust_01138,uniq_cust_00156,81161,rio de janeiro,RJ
+cust_01139,uniq_cust_01139,86869,sao paulo,SP
+cust_01140,uniq_cust_00104,27660,rio de janeiro,RJ
+cust_01141,uniq_cust_01141,24746,belo horizonte,MG
+cust_01142,uniq_cust_01142,71595,porto alegre,DF
+cust_01143,uniq_cust_01143,65068,porto alegre,BA
+cust_01144,uniq_cust_01144,26641,porto alegre,BA
+cust_01145,uniq_cust_01145,44288,sao paulo,SP
+cust_01146,uniq_cust_01146,95682,porto alegre,SC
+cust_01147,uniq_cust_01147,01462,porto alegre,PR
+cust_01148,uniq_cust_01148,40345,sao paulo,SP
+cust_01149,uniq_cust_01149,28142,porto alegre,SC
+cust_01150,uniq_cust_01150,07117,sao paulo,SP
+cust_01151,uniq_cust_01151,56231,rio de janeiro,RJ
+cust_01152,uniq_cust_01152,81081,porto alegre,SC
+cust_01153,uniq_cust_01153,54778,rio de janeiro,RJ
+cust_01154,uniq_cust_01154,58716,sao paulo,SP
+cust_01155,uniq_cust_00133,26551,rio de janeiro,RJ
+cust_01156,uniq_cust_01156,92748,porto alegre,DF
+cust_01157,uniq_cust_01157,05822,sao paulo,SP
+cust_01158,uniq_cust_01158,27197,porto alegre,SC
+cust_01159,uniq_cust_01159,84399,rio de janeiro,RJ
+cust_01160,uniq_cust_01160,44452,sao paulo,SP
+cust_01161,uniq_cust_01161,58950,porto alegre,PR
+cust_01162,uniq_cust_01162,70409,belo horizonte,MG
+cust_01163,uniq_cust_01163,63205,rio de janeiro,RJ
+cust_01164,uniq_cust_01164,41903,belo horizonte,MG
+cust_01165,uniq_cust_01165,42744,porto alegre,RS
+cust_01166,uniq_cust_01166,07053,porto alegre,SC
+cust_01167,uniq_cust_00240,50318,belo horizonte,MG
+cust_01168,uniq_cust_01168,31716,porto alegre,PE
+cust_01169,uniq_cust_01169,92763,porto alegre,PE
+cust_01170,uniq_cust_01170,58653,belo horizonte,MG
+cust_01171,uniq_cust_01171,76150,belo horizonte,MG
+cust_01172,uniq_cust_01172,47969,porto alegre,GO
+cust_01173,uniq_cust_01173,56141,porto alegre,PE
+cust_01174,uniq_cust_01174,30542,belo horizonte,MG
+cust_01175,uniq_cust_01175,63917,porto alegre,BA
+cust_01176,uniq_cust_01176,84451,sao paulo,SP
+cust_01177,uniq_cust_01177,78346,porto alegre,PR
+cust_01178,uniq_cust_01178,96463,rio de janeiro,RJ
+cust_01179,uniq_cust_01179,70152,porto alegre,PE
+cust_01180,uniq_cust_01180,79288,porto alegre,PE
+cust_01181,uniq_cust_01181,14040,porto alegre,BA
+cust_01182,uniq_cust_01182,01162,porto alegre,GO
+cust_01183,uniq_cust_01183,45688,rio de janeiro,RJ
+cust_01184,uniq_cust_00156,50535,sao paulo,SP
+cust_01185,uniq_cust_01185,20775,sao paulo,SP
+cust_01186,uniq_cust_01186,67798,sao paulo,SP
+cust_01187,uniq_cust_01187,09312,porto alegre,BA
+cust_01188,uniq_cust_01188,80306,porto alegre,PE
+cust_01189,uniq_cust_01189,79686,sao paulo,SP
+cust_01190,uniq_cust_01190,77816,sao paulo,SP
+cust_01191,uniq_cust_01191,76851,porto alegre,GO
+cust_01192,uniq_cust_01192,17501,porto alegre,SC
+cust_01193,uniq_cust_01193,63754,porto alegre,DF
+cust_01194,uniq_cust_01194,39762,porto alegre,DF
+cust_01195,uniq_cust_01195,60706,sao paulo,SP
+cust_01196,uniq_cust_01196,95559,sao paulo,SP
+cust_01197,uniq_cust_01197,59032,rio de janeiro,RJ
+cust_01198,uniq_cust_01198,02538,porto alegre,SC
+cust_01199,uniq_cust_01199,27940,porto alegre,BA
+cust_01200,uniq_cust_01200,92399,belo horizonte,MG
+cust_01201,uniq_cust_01201,35990,belo horizonte,MG
+cust_01202,uniq_cust_01202,21947,rio de janeiro,RJ
+cust_01203,uniq_cust_01203,30508,porto alegre,GO
+cust_01204,uniq_cust_00081,05043,rio de janeiro,RJ
+cust_01205,uniq_cust_01205,69548,porto alegre,GO
+cust_01206,uniq_cust_01206,20599,porto alegre,BA
+cust_01207,uniq_cust_01207,84125,porto alegre,GO
+cust_01208,uniq_cust_01208,19784,porto alegre,PE
+cust_01209,uniq_cust_01209,75312,rio de janeiro,RJ
+cust_01210,uniq_cust_01210,89560,porto alegre,GO
+cust_01211,uniq_cust_01211,71354,belo horizonte,MG
+cust_01212,uniq_cust_01212,04772,rio de janeiro,RJ
+cust_01213,uniq_cust_01213,39759,porto alegre,BA
+cust_01214,uniq_cust_01214,66050,sao paulo,SP
+cust_01215,uniq_cust_01215,27656,porto alegre,GO
+cust_01216,uniq_cust_01216,08782,sao paulo,SP
+cust_01217,uniq_cust_01217,53595,rio de janeiro,RJ
+cust_01218,uniq_cust_01218,98791,sao paulo,SP
+cust_01219,uniq_cust_00274,07819,belo horizonte,MG
+cust_01220,uniq_cust_01220,98368,porto alegre,GO
+cust_01221,uniq_cust_01221,14712,rio de janeiro,RJ
+cust_01222,uniq_cust_01222,33687,porto alegre,PE
+cust_01223,uniq_cust_01223,65775,porto alegre,PR
+cust_01224,uniq_cust_01224,80839,porto alegre,GO
+cust_01225,uniq_cust_01225,19075,porto alegre,BA
+cust_01226,uniq_cust_01226,92126,porto alegre,PE
+cust_01227,uniq_cust_01227,67530,sao paulo,SP
+cust_01228,uniq_cust_01228,36965,porto alegre,PR
+cust_01229,uniq_cust_01229,72562,rio de janeiro,RJ
+cust_01230,uniq_cust_01230,56658,belo horizonte,MG
+cust_01231,uniq_cust_01231,45818,rio de janeiro,RJ
+cust_01232,uniq_cust_01232,31451,rio de janeiro,RJ
+cust_01233,uniq_cust_00051,92817,belo horizonte,MG
+cust_01234,uniq_cust_01234,92175,belo horizonte,MG
+cust_01235,uniq_cust_01235,89955,porto alegre,PR
+cust_01236,uniq_cust_01236,84118,rio de janeiro,RJ
+cust_01237,uniq_cust_01237,15691,porto alegre,RS
+cust_01238,uniq_cust_01238,31838,porto alegre,DF
+cust_01239,uniq_cust_01239,77745,porto alegre,BA
+cust_01240,uniq_cust_00164,99541,porto alegre,PR
+cust_01241,uniq_cust_01241,91982,sao paulo,SP
+cust_01242,uniq_cust_01242,12971,rio de janeiro,RJ
+cust_01243,uniq_cust_01243,36219,porto alegre,PE
+cust_01244,uniq_cust_01244,70323,porto alegre,RS
+cust_01245,uniq_cust_01245,49790,sao paulo,SP
+cust_01246,uniq_cust_01246,87912,porto alegre,DF
+cust_01247,uniq_cust_01247,93473,belo horizonte,MG
+cust_01248,uniq_cust_01248,08634,sao paulo,SP
+cust_01249,uniq_cust_01249,29092,porto alegre,SC
+cust_01250,uniq_cust_01250,27674,porto alegre,PR
+cust_01251,uniq_cust_01251,32692,porto alegre,DF
+cust_01252,uniq_cust_01252,83058,rio de janeiro,RJ
+cust_01253,uniq_cust_01253,54934,porto alegre,GO
+cust_01254,uniq_cust_01254,96495,porto alegre,DF
+cust_01255,uniq_cust_01255,60844,porto alegre,DF
+cust_01256,uniq_cust_01256,13136,sao paulo,SP
+cust_01257,uniq_cust_00084,14024,porto alegre,GO
+cust_01258,uniq_cust_01258,07067,sao paulo,SP
+cust_01259,uniq_cust_01259,84347,sao paulo,SP
+cust_01260,uniq_cust_01260,83878,porto alegre,SC
+cust_01261,uniq_cust_01261,09545,rio de janeiro,RJ
+cust_01262,uniq_cust_01262,38631,porto alegre,SC
+cust_01263,uniq_cust_01263,66731,porto alegre,PE
+cust_01264,uniq_cust_01264,33977,porto alegre,DF
+cust_01265,uniq_cust_01265,96977,porto alegre,SC
+cust_01266,uniq_cust_01266,47789,rio de janeiro,RJ
+cust_01267,uniq_cust_01267,16955,porto alegre,SC
+cust_01268,uniq_cust_01268,28997,rio de janeiro,RJ
+cust_01269,uniq_cust_00083,31013,sao paulo,SP
+cust_01270,uniq_cust_00225,84714,belo horizonte,MG
+cust_01271,uniq_cust_01271,08525,belo horizonte,MG
+cust_01272,uniq_cust_01272,20198,sao paulo,SP
+cust_01273,uniq_cust_01273,59526,porto alegre,BA
+cust_01274,uniq_cust_01274,10133,belo horizonte,MG
+cust_01275,uniq_cust_01275,80933,porto alegre,DF
+cust_01276,uniq_cust_01276,49900,sao paulo,SP
+cust_01277,uniq_cust_01277,71797,belo horizonte,MG
+cust_01278,uniq_cust_00203,98716,sao paulo,SP
+cust_01279,uniq_cust_01279,44207,porto alegre,PR
+cust_01280,uniq_cust_01280,81137,sao paulo,SP
+cust_01281,uniq_cust_01281,98976,porto alegre,BA
+cust_01282,uniq_cust_01282,58743,rio de janeiro,RJ
+cust_01283,uniq_cust_01283,03287,porto alegre,SC
+cust_01284,uniq_cust_01284,06527,porto alegre,SC
+cust_01285,uniq_cust_01285,22040,rio de janeiro,RJ
+cust_01286,uniq_cust_01286,47339,rio de janeiro,RJ
+cust_01287,uniq_cust_01287,57401,sao paulo,SP
+cust_01288,uniq_cust_01288,13917,sao paulo,SP
+cust_01289,uniq_cust_01289,05728,porto alegre,BA
+cust_01290,uniq_cust_01290,62383,rio de janeiro,RJ
+cust_01291,uniq_cust_01291,47997,porto alegre,RS
+cust_01292,uniq_cust_01292,33095,belo horizonte,MG
+cust_01293,uniq_cust_01293,46561,rio de janeiro,RJ
+cust_01294,uniq_cust_01294,80853,porto alegre,DF
+cust_01295,uniq_cust_01295,07301,porto alegre,DF
+cust_01296,uniq_cust_01296,70758,porto alegre,BA
+cust_01297,uniq_cust_01297,35283,porto alegre,SC
+cust_01298,uniq_cust_01298,90604,porto alegre,RS
+cust_01299,uniq_cust_01299,72207,sao paulo,SP
+cust_01300,uniq_cust_01300,62507,porto alegre,SC
+cust_01301,uniq_cust_01301,42584,porto alegre,PR
+cust_01302,uniq_cust_01302,12569,sao paulo,SP
+cust_01303,uniq_cust_01303,86757,belo horizonte,MG
+cust_01304,uniq_cust_01304,91423,porto alegre,GO
+cust_01305,uniq_cust_00235,76547,belo horizonte,MG
+cust_01306,uniq_cust_00078,80879,sao paulo,SP
+cust_01307,uniq_cust_01307,91210,rio de janeiro,RJ
+cust_01308,uniq_cust_01308,49288,rio de janeiro,RJ
+cust_01309,uniq_cust_00171,43030,sao paulo,SP
+cust_01310,uniq_cust_01310,63360,rio de janeiro,RJ
+cust_01311,uniq_cust_01311,19231,belo horizonte,MG
+cust_01312,uniq_cust_01312,66861,belo horizonte,MG
+cust_01313,uniq_cust_01313,29958,belo horizonte,MG
+cust_01314,uniq_cust_01314,70527,porto alegre,PE
+cust_01315,uniq_cust_01315,74001,porto alegre,GO
+cust_01316,uniq_cust_01316,99049,belo horizonte,MG
+cust_01317,uniq_cust_01317,87862,porto alegre,DF
+cust_01318,uniq_cust_01318,70272,sao paulo,SP
+cust_01319,uniq_cust_01319,63980,sao paulo,SP
+cust_01320,uniq_cust_01320,27882,sao paulo,SP
+cust_01321,uniq_cust_01321,67058,rio de janeiro,RJ
+cust_01322,uniq_cust_01322,42002,sao paulo,SP
+cust_01323,uniq_cust_01323,60833,belo horizonte,MG
+cust_01324,uniq_cust_01324,40094,sao paulo,SP
+cust_01325,uniq_cust_01325,03480,porto alegre,RS
+cust_01326,uniq_cust_01326,53197,porto alegre,DF
+cust_01327,uniq_cust_01327,72632,sao paulo,SP
+cust_01328,uniq_cust_01328,51502,sao paulo,SP
+cust_01329,uniq_cust_01329,18425,sao paulo,SP
+cust_01330,uniq_cust_01330,31560,porto alegre,RS
+cust_01331,uniq_cust_00254,03075,belo horizonte,MG
+cust_01332,uniq_cust_01332,04468,porto alegre,PR
+cust_01333,uniq_cust_01333,32998,porto alegre,DF
+cust_01334,uniq_cust_01334,39215,sao paulo,SP
+cust_01335,uniq_cust_01335,48767,porto alegre,SC
+cust_01336,uniq_cust_01336,67792,porto alegre,SC
+cust_01337,uniq_cust_01337,11782,rio de janeiro,RJ
+cust_01338,uniq_cust_01338,55249,porto alegre,GO
+cust_01339,uniq_cust_00042,53564,sao paulo,SP
+cust_01340,uniq_cust_01340,75017,rio de janeiro,RJ
+cust_01341,uniq_cust_01341,56952,rio de janeiro,RJ
+cust_01342,uniq_cust_01342,65166,porto alegre,GO
+cust_01343,uniq_cust_01343,85929,belo horizonte,MG
+cust_01344,uniq_cust_01344,95447,porto alegre,BA
+cust_01345,uniq_cust_01345,05764,porto alegre,PR
+cust_01346,uniq_cust_01346,27729,porto alegre,DF
+cust_01347,uniq_cust_01347,81164,belo horizonte,MG
+cust_01348,uniq_cust_01348,92097,sao paulo,SP
+cust_01349,uniq_cust_00141,39525,belo horizonte,MG
+cust_01350,uniq_cust_01350,62230,porto alegre,PE
+cust_01351,uniq_cust_01351,51402,sao paulo,SP
+cust_01352,uniq_cust_01352,30723,sao paulo,SP
+cust_01353,uniq_cust_01353,34897,belo horizonte,MG
+cust_01354,uniq_cust_01354,08327,rio de janeiro,RJ
+cust_01355,uniq_cust_01355,87222,belo horizonte,MG
+cust_01356,uniq_cust_01356,95981,porto alegre,PE
+cust_01357,uniq_cust_01357,26835,rio de janeiro,RJ
+cust_01358,uniq_cust_01358,93851,porto alegre,BA
+cust_01359,uniq_cust_01359,64853,rio de janeiro,RJ
+cust_01360,uniq_cust_01360,18341,porto alegre,RS
+cust_01361,uniq_cust_01361,98018,porto alegre,GO
+cust_01362,uniq_cust_00281,32170,porto alegre,PE
+cust_01363,uniq_cust_01363,97974,porto alegre,GO
+cust_01364,uniq_cust_01364,84781,porto alegre,BA
+cust_01365,uniq_cust_01365,56023,porto alegre,RS
+cust_01366,uniq_cust_01366,15715,porto alegre,RS
+cust_01367,uniq_cust_01367,43542,porto alegre,RS
+cust_01368,uniq_cust_01368,36395,porto alegre,RS
+cust_01369,uniq_cust_00101,10926,porto alegre,RS
+cust_01370,uniq_cust_01370,14958,porto alegre,SC
+cust_01371,uniq_cust_01371,86212,sao paulo,SP
+cust_01372,uniq_cust_01372,52904,sao paulo,SP
+cust_01373,uniq_cust_01373,79396,sao paulo,SP
+cust_01374,uniq_cust_01374,88004,sao paulo,SP
+cust_01375,uniq_cust_01375,95512,belo horizonte,MG
+cust_01376,uniq_cust_01376,63290,belo horizonte,MG
+cust_01377,uniq_cust_01377,11615,sao paulo,SP
+cust_01378,uniq_cust_01378,29626,porto alegre,PR
+cust_01379,uniq_cust_01379,71816,belo horizonte,MG
+cust_01380,uniq_cust_01380,74619,porto alegre,RS
+cust_01381,uniq_cust_01381,33105,sao paulo,SP
+cust_01382,uniq_cust_01382,68225,porto alegre,DF
+cust_01383,uniq_cust_00079,89974,belo horizonte,MG
+cust_01384,uniq_cust_01384,57540,sao paulo,SP
+cust_01385,uniq_cust_01385,73008,belo horizonte,MG
+cust_01386,uniq_cust_01386,05579,porto alegre,PE
+cust_01387,uniq_cust_01387,47635,sao paulo,SP
+cust_01388,uniq_cust_01388,04343,porto alegre,RS
+cust_01389,uniq_cust_01389,57586,porto alegre,RS
+cust_01390,uniq_cust_01390,81087,porto alegre,SC
+cust_01391,uniq_cust_01391,05776,belo horizonte,MG
+cust_01392,uniq_cust_01392,55898,porto alegre,PE
+cust_01393,uniq_cust_01393,28286,porto alegre,SC
+cust_01394,uniq_cust_01394,17575,sao paulo,SP
+cust_01395,uniq_cust_01395,96095,porto alegre,GO
+cust_01396,uniq_cust_01396,86242,porto alegre,SC
+cust_01397,uniq_cust_01397,83847,porto alegre,BA
+cust_01398,uniq_cust_01398,55745,sao paulo,SP
+cust_01399,uniq_cust_01399,76941,sao paulo,SP
+cust_01400,uniq_cust_01400,14712,sao paulo,SP
+cust_01401,uniq_cust_01401,79128,rio de janeiro,RJ
+cust_01402,uniq_cust_01402,68155,porto alegre,PR
+cust_01403,uniq_cust_01403,57377,porto alegre,PR
+cust_01404,uniq_cust_01404,22569,sao paulo,SP
+cust_01405,uniq_cust_01405,08199,porto alegre,SC
+cust_01406,uniq_cust_01406,57094,sao paulo,SP
+cust_01407,uniq_cust_00064,71342,porto alegre,PE
+cust_01408,uniq_cust_01408,97238,porto alegre,GO
+cust_01409,uniq_cust_01409,50030,belo horizonte,MG
+cust_01410,uniq_cust_01410,78956,porto alegre,SC
+cust_01411,uniq_cust_01411,14574,porto alegre,SC
+cust_01412,uniq_cust_01412,38445,porto alegre,DF
+cust_01413,uniq_cust_01413,28940,belo horizonte,MG
+cust_01414,uniq_cust_00016,45677,rio de janeiro,RJ
+cust_01415,uniq_cust_01415,12476,porto alegre,PR
+cust_01416,uniq_cust_01416,46858,belo horizonte,MG
+cust_01417,uniq_cust_01417,20103,sao paulo,SP
+cust_01418,uniq_cust_01418,76819,rio de janeiro,RJ
+cust_01419,uniq_cust_00258,98087,sao paulo,SP
+cust_01420,uniq_cust_01420,04196,sao paulo,SP
+cust_01421,uniq_cust_01421,79139,belo horizonte,MG
+cust_01422,uniq_cust_01422,39061,porto alegre,PR
+cust_01423,uniq_cust_01423,15319,porto alegre,PE
+cust_01424,uniq_cust_01424,15219,porto alegre,DF
+cust_01425,uniq_cust_01425,86914,belo horizonte,MG
+cust_01426,uniq_cust_01426,50912,rio de janeiro,RJ
+cust_01427,uniq_cust_01427,12709,sao paulo,SP
+cust_01428,uniq_cust_01428,12817,porto alegre,PR
+cust_01429,uniq_cust_01429,55528,porto alegre,PE
+cust_01430,uniq_cust_01430,74883,porto alegre,RS
+cust_01431,uniq_cust_01431,04963,sao paulo,SP
+cust_01432,uniq_cust_00121,85187,sao paulo,SP
+cust_01433,uniq_cust_00145,21400,porto alegre,GO
+cust_01434,uniq_cust_01434,03342,sao paulo,SP
+cust_01435,uniq_cust_01435,44284,porto alegre,SC
+cust_01436,uniq_cust_01436,57064,sao paulo,SP
+cust_01437,uniq_cust_01437,16742,belo horizonte,MG
+cust_01438,uniq_cust_00275,80042,belo horizonte,MG
+cust_01439,uniq_cust_01439,76129,porto alegre,BA
+cust_01440,uniq_cust_01440,41100,belo horizonte,MG
+cust_01441,uniq_cust_01441,76064,porto alegre,BA
+cust_01442,uniq_cust_01442,02869,porto alegre,DF
+cust_01443,uniq_cust_01443,31500,belo horizonte,MG
+cust_01444,uniq_cust_00041,58464,porto alegre,DF
+cust_01445,uniq_cust_01445,72018,porto alegre,RS
+cust_01446,uniq_cust_01446,21186,belo horizonte,MG
+cust_01447,uniq_cust_01447,98195,porto alegre,GO
+cust_01448,uniq_cust_01448,03714,porto alegre,PE
+cust_01449,uniq_cust_01449,27481,sao paulo,SP
+cust_01450,uniq_cust_01450,72627,rio de janeiro,RJ
+cust_01451,uniq_cust_01451,14143,porto alegre,BA
+cust_01452,uniq_cust_01452,64732,rio de janeiro,RJ
+cust_01453,uniq_cust_01453,33472,porto alegre,PR
+cust_01454,uniq_cust_01454,46186,sao paulo,SP
+cust_01455,uniq_cust_01455,21164,sao paulo,SP
+cust_01456,uniq_cust_01456,24275,porto alegre,PE
+cust_01457,uniq_cust_01457,32827,porto alegre,RS
+cust_01458,uniq_cust_01458,45653,porto alegre,DF
+cust_01459,uniq_cust_01459,88566,porto alegre,DF
+cust_01460,uniq_cust_00211,53907,sao paulo,SP
+cust_01461,uniq_cust_01461,30525,porto alegre,GO
+cust_01462,uniq_cust_00024,85098,belo horizonte,MG
+cust_01463,uniq_cust_01463,62239,sao paulo,SP
+cust_01464,uniq_cust_01464,34192,porto alegre,PE
+cust_01465,uniq_cust_01465,48304,porto alegre,RS
+cust_01466,uniq_cust_01466,77316,porto alegre,DF
+cust_01467,uniq_cust_01467,23561,sao paulo,SP
+cust_01468,uniq_cust_01468,49555,belo horizonte,MG
+cust_01469,uniq_cust_01469,22037,porto alegre,SC
+cust_01470,uniq_cust_01470,48717,porto alegre,BA
+cust_01471,uniq_cust_01471,79812,rio de janeiro,RJ
+cust_01472,uniq_cust_01472,16494,belo horizonte,MG
+cust_01473,uniq_cust_00038,06691,porto alegre,PE
+cust_01474,uniq_cust_01474,94065,porto alegre,PE
+cust_01475,uniq_cust_01475,48010,porto alegre,BA
+cust_01476,uniq_cust_01476,36372,porto alegre,PE
+cust_01477,uniq_cust_00076,89780,porto alegre,GO
+cust_01478,uniq_cust_01478,25502,sao paulo,SP
+cust_01479,uniq_cust_01479,16720,porto alegre,RS
+cust_01480,uniq_cust_01480,88768,porto alegre,PR
+cust_01481,uniq_cust_01481,88023,sao paulo,SP
+cust_01482,uniq_cust_01482,96487,porto alegre,RS
+cust_01483,uniq_cust_00097,70185,porto alegre,DF
+cust_01484,uniq_cust_01484,11358,sao paulo,SP
+cust_01485,uniq_cust_01485,88866,porto alegre,DF
+cust_01486,uniq_cust_01486,06897,belo horizonte,MG
+cust_01487,uniq_cust_01487,72876,sao paulo,SP
+cust_01488,uniq_cust_01488,43262,porto alegre,GO
+cust_01489,uniq_cust_01489,21834,porto alegre,DF
+cust_01490,uniq_cust_01490,96641,belo horizonte,MG
+cust_01491,uniq_cust_01491,05077,belo horizonte,MG
+cust_01492,uniq_cust_01492,63907,porto alegre,DF
+cust_01493,uniq_cust_01493,66102,porto alegre,GO
+cust_01494,uniq_cust_01494,19601,sao paulo,SP
+cust_01495,uniq_cust_01495,84823,sao paulo,SP
+cust_01496,uniq_cust_01496,44222,porto alegre,SC
+cust_01497,uniq_cust_00237,70933,porto alegre,SC
+cust_01498,uniq_cust_01498,59243,porto alegre,DF
+cust_01499,uniq_cust_01499,13407,porto alegre,PE
+cust_01500,uniq_cust_01500,85834,sao paulo,SP
+cust_01501,uniq_cust_00110,76747,porto alegre,BA
+cust_01502,uniq_cust_01502,78648,sao paulo,SP
+cust_01503,uniq_cust_00076,51436,porto alegre,RS
+cust_01504,uniq_cust_01504,03723,belo horizonte,MG
+cust_01505,uniq_cust_01505,95045,porto alegre,SC
+cust_01506,uniq_cust_01506,15612,porto alegre,PE
+cust_01507,uniq_cust_01507,69380,rio de janeiro,RJ
+cust_01508,uniq_cust_01508,11376,belo horizonte,MG
+cust_01509,uniq_cust_01509,89746,porto alegre,GO
+cust_01510,uniq_cust_01510,69363,sao paulo,SP
+cust_01511,uniq_cust_01511,97521,porto alegre,GO
+cust_01512,uniq_cust_01512,28854,porto alegre,DF
+cust_01513,uniq_cust_01513,90057,rio de janeiro,RJ
+cust_01514,uniq_cust_01514,26183,porto alegre,BA
+cust_01515,uniq_cust_01515,82004,rio de janeiro,RJ
+cust_01516,uniq_cust_01516,23873,sao paulo,SP
+cust_01517,uniq_cust_01517,35501,porto alegre,RS
+cust_01518,uniq_cust_01518,81126,sao paulo,SP
+cust_01519,uniq_cust_01519,35813,belo horizonte,MG
+cust_01520,uniq_cust_01520,80996,porto alegre,DF
+cust_01521,uniq_cust_01521,46406,belo horizonte,MG
+cust_01522,uniq_cust_01522,53524,porto alegre,PE
+cust_01523,uniq_cust_00215,67191,porto alegre,DF
+cust_01524,uniq_cust_01524,25553,porto alegre,RS
+cust_01525,uniq_cust_01525,44197,belo horizonte,MG
+cust_01526,uniq_cust_00033,42835,rio de janeiro,RJ
+cust_01527,uniq_cust_01527,82203,porto alegre,SC
+cust_01528,uniq_cust_01528,54378,rio de janeiro,RJ
+cust_01529,uniq_cust_01529,15664,sao paulo,SP
+cust_01530,uniq_cust_01530,69548,porto alegre,GO
+cust_01531,uniq_cust_01531,32497,sao paulo,SP
+cust_01532,uniq_cust_01532,39141,porto alegre,DF
+cust_01533,uniq_cust_01533,74556,rio de janeiro,RJ
+cust_01534,uniq_cust_01534,27135,belo horizonte,MG
+cust_01535,uniq_cust_01535,74000,porto alegre,DF
+cust_01536,uniq_cust_01536,24579,rio de janeiro,RJ
+cust_01537,uniq_cust_01537,24577,rio de janeiro,RJ
+cust_01538,uniq_cust_01538,45115,porto alegre,PE
+cust_01539,uniq_cust_01539,48209,porto alegre,PE
+cust_01540,uniq_cust_01540,88805,porto alegre,SC
+cust_01541,uniq_cust_01541,74150,porto alegre,RS
+cust_01542,uniq_cust_01542,16492,sao paulo,SP
+cust_01543,uniq_cust_00072,66634,porto alegre,PR
+cust_01544,uniq_cust_01544,68277,porto alegre,GO
+cust_01545,uniq_cust_01545,56067,rio de janeiro,RJ
+cust_01546,uniq_cust_01546,80376,porto alegre,RS
+cust_01547,uniq_cust_01547,91083,porto alegre,DF
+cust_01548,uniq_cust_01548,45970,porto alegre,SC
+cust_01549,uniq_cust_00063,58248,porto alegre,PE
+cust_01550,uniq_cust_01550,09800,porto alegre,PE
+cust_01551,uniq_cust_01551,76967,porto alegre,DF
+cust_01552,uniq_cust_01552,51638,porto alegre,RS
+cust_01553,uniq_cust_01553,71471,porto alegre,PR
+cust_01554,uniq_cust_00180,56504,porto alegre,BA
+cust_01555,uniq_cust_01555,29770,porto alegre,BA
+cust_01556,uniq_cust_01556,58266,sao paulo,SP
+cust_01557,uniq_cust_01557,50624,porto alegre,RS
+cust_01558,uniq_cust_00198,06130,porto alegre,PR
+cust_01559,uniq_cust_01559,94746,sao paulo,SP
+cust_01560,uniq_cust_01560,77466,porto alegre,SC
+cust_01561,uniq_cust_01561,36434,porto alegre,PR
+cust_01562,uniq_cust_01562,43395,porto alegre,DF
+cust_01563,uniq_cust_00252,22868,porto alegre,DF
+cust_01564,uniq_cust_01564,31926,porto alegre,BA
+cust_01565,uniq_cust_01565,22283,sao paulo,SP
+cust_01566,uniq_cust_01566,71924,porto alegre,PE
+cust_01567,uniq_cust_01567,98784,rio de janeiro,RJ
+cust_01568,uniq_cust_01568,82226,sao paulo,SP
+cust_01569,uniq_cust_01569,47853,rio de janeiro,RJ
+cust_01570,uniq_cust_01570,63760,porto alegre,SC
+cust_01571,uniq_cust_01571,82689,belo horizonte,MG
+cust_01572,uniq_cust_00291,92042,porto alegre,PE
+cust_01573,uniq_cust_01573,10069,porto alegre,BA
+cust_01574,uniq_cust_01574,32233,sao paulo,SP
+cust_01575,uniq_cust_00079,47222,rio de janeiro,RJ
+cust_01576,uniq_cust_01576,68838,sao paulo,SP
+cust_01577,uniq_cust_00132,48779,sao paulo,SP
+cust_01578,uniq_cust_01578,22604,sao paulo,SP
+cust_01579,uniq_cust_00215,56228,sao paulo,SP
+cust_01580,uniq_cust_01580,59107,sao paulo,SP
+cust_01581,uniq_cust_01581,49236,belo horizonte,MG
+cust_01582,uniq_cust_01582,34030,sao paulo,SP
+cust_01583,uniq_cust_01583,98863,belo horizonte,MG
+cust_01584,uniq_cust_01584,91229,porto alegre,RS
+cust_01585,uniq_cust_01585,56416,sao paulo,SP
+cust_01586,uniq_cust_01586,55239,porto alegre,DF
+cust_01587,uniq_cust_01587,60987,sao paulo,SP
+cust_01588,uniq_cust_01588,34909,sao paulo,SP
+cust_01589,uniq_cust_01589,66647,porto alegre,PE
+cust_01590,uniq_cust_01590,55911,porto alegre,BA
+cust_01591,uniq_cust_01591,93641,sao paulo,SP
+cust_01592,uniq_cust_01592,90368,sao paulo,SP
+cust_01593,uniq_cust_01593,76889,rio de janeiro,RJ
+cust_01594,uniq_cust_01594,57992,rio de janeiro,RJ
+cust_01595,uniq_cust_01595,93441,porto alegre,DF
+cust_01596,uniq_cust_01596,15471,porto alegre,DF
+cust_01597,uniq_cust_01597,39124,porto alegre,GO
+cust_01598,uniq_cust_00075,98119,sao paulo,SP
+cust_01599,uniq_cust_01599,15327,sao paulo,SP
+cust_01600,uniq_cust_01600,67381,rio de janeiro,RJ
+cust_01601,uniq_cust_01601,43951,porto alegre,SC
+cust_01602,uniq_cust_01602,97586,rio de janeiro,RJ
+cust_01603,uniq_cust_01603,66046,porto alegre,PE
+cust_01604,uniq_cust_01604,78348,belo horizonte,MG
+cust_01605,uniq_cust_01605,03994,porto alegre,BA
+cust_01606,uniq_cust_01606,41466,belo horizonte,MG
+cust_01607,uniq_cust_01607,52176,sao paulo,SP
+cust_01608,uniq_cust_01608,17787,porto alegre,DF
+cust_01609,uniq_cust_01609,81566,porto alegre,GO
+cust_01610,uniq_cust_01610,76001,belo horizonte,MG
+cust_01611,uniq_cust_01611,53943,belo horizonte,MG
+cust_01612,uniq_cust_01612,87714,porto alegre,DF
+cust_01613,uniq_cust_00003,88098,porto alegre,PR
+cust_01614,uniq_cust_01614,78835,rio de janeiro,RJ
+cust_01615,uniq_cust_00282,62637,rio de janeiro,RJ
+cust_01616,uniq_cust_01616,09339,porto alegre,GO
+cust_01617,uniq_cust_01617,49002,porto alegre,BA
+cust_01618,uniq_cust_01618,02309,sao paulo,SP
+cust_01619,uniq_cust_01619,31334,rio de janeiro,RJ
+cust_01620,uniq_cust_01620,76332,sao paulo,SP
+cust_01621,uniq_cust_01621,20219,porto alegre,PE
+cust_01622,uniq_cust_01622,63251,rio de janeiro,RJ
+cust_01623,uniq_cust_01623,65947,sao paulo,SP
+cust_01624,uniq_cust_01624,51732,porto alegre,DF
+cust_01625,uniq_cust_01625,69023,rio de janeiro,RJ
+cust_01626,uniq_cust_01626,30209,rio de janeiro,RJ
+cust_01627,uniq_cust_01627,79878,belo horizonte,MG
+cust_01628,uniq_cust_01628,97730,porto alegre,GO
+cust_01629,uniq_cust_01629,84517,belo horizonte,MG
+cust_01630,uniq_cust_01630,75338,porto alegre,GO
+cust_01631,uniq_cust_01631,72078,sao paulo,SP
+cust_01632,uniq_cust_01632,88791,porto alegre,DF
+cust_01633,uniq_cust_01633,98233,porto alegre,GO
+cust_01634,uniq_cust_01634,79845,belo horizonte,MG
+cust_01635,uniq_cust_01635,91150,belo horizonte,MG
+cust_01636,uniq_cust_01636,90364,rio de janeiro,RJ
+cust_01637,uniq_cust_01637,04346,sao paulo,SP
+cust_01638,uniq_cust_00022,96453,porto alegre,BA
+cust_01639,uniq_cust_01639,22488,porto alegre,PE
+cust_01640,uniq_cust_00247,16712,porto alegre,BA
+cust_01641,uniq_cust_01641,66254,porto alegre,PE
+cust_01642,uniq_cust_01642,30134,porto alegre,DF
+cust_01643,uniq_cust_01643,91459,porto alegre,DF
+cust_01644,uniq_cust_01644,34013,rio de janeiro,RJ
+cust_01645,uniq_cust_01645,92474,sao paulo,SP
+cust_01646,uniq_cust_01646,01758,sao paulo,SP
+cust_01647,uniq_cust_01647,46159,porto alegre,GO
+cust_01648,uniq_cust_01648,69529,porto alegre,BA
+cust_01649,uniq_cust_01649,57424,porto alegre,GO
+cust_01650,uniq_cust_01650,63441,porto alegre,GO
+cust_01651,uniq_cust_01651,21652,sao paulo,SP
+cust_01652,uniq_cust_01652,52782,porto alegre,PR
+cust_01653,uniq_cust_01653,18616,rio de janeiro,RJ
+cust_01654,uniq_cust_01654,53054,belo horizonte,MG
+cust_01655,uniq_cust_01655,70148,porto alegre,BA
+cust_01656,uniq_cust_01656,96419,porto alegre,BA
+cust_01657,uniq_cust_01657,15908,rio de janeiro,RJ
+cust_01658,uniq_cust_01658,84578,porto alegre,SC
+cust_01659,uniq_cust_01659,19615,rio de janeiro,RJ
+cust_01660,uniq_cust_01660,81189,porto alegre,RS
+cust_01661,uniq_cust_01661,82947,porto alegre,SC
+cust_01662,uniq_cust_01662,15923,rio de janeiro,RJ
+cust_01663,uniq_cust_01663,38485,porto alegre,SC
+cust_01664,uniq_cust_01664,80022,porto alegre,DF
+cust_01665,uniq_cust_01665,47220,sao paulo,SP
+cust_01666,uniq_cust_01666,95617,porto alegre,PR
+cust_01667,uniq_cust_01667,24249,belo horizonte,MG
+cust_01668,uniq_cust_01668,63747,porto alegre,RS
+cust_01669,uniq_cust_01669,49382,porto alegre,GO
+cust_01670,uniq_cust_01670,29884,porto alegre,PR
+cust_01671,uniq_cust_01671,73825,porto alegre,BA
+cust_01672,uniq_cust_01672,77844,rio de janeiro,RJ
+cust_01673,uniq_cust_01673,45152,porto alegre,GO
+cust_01674,uniq_cust_01674,06103,porto alegre,PR
+cust_01675,uniq_cust_01675,51861,porto alegre,BA
+cust_01676,uniq_cust_01676,51725,sao paulo,SP
+cust_01677,uniq_cust_01677,70909,porto alegre,BA
+cust_01678,uniq_cust_01678,17095,porto alegre,GO
+cust_01679,uniq_cust_01679,14328,sao paulo,SP
+cust_01680,uniq_cust_01680,35806,porto alegre,DF
+cust_01681,uniq_cust_01681,12371,porto alegre,BA
+cust_01682,uniq_cust_01682,05094,sao paulo,SP
+cust_01683,uniq_cust_00139,69375,porto alegre,PE
+cust_01684,uniq_cust_01684,51465,porto alegre,SC
+cust_01685,uniq_cust_01685,19146,porto alegre,BA
+cust_01686,uniq_cust_00239,13648,sao paulo,SP
+cust_01687,uniq_cust_01687,98714,porto alegre,GO
+cust_01688,uniq_cust_01688,11169,porto alegre,PR
+cust_01689,uniq_cust_01689,79485,porto alegre,PR
+cust_01690,uniq_cust_01690,50904,porto alegre,PR
+cust_01691,uniq_cust_01691,88685,sao paulo,SP
+cust_01692,uniq_cust_01692,50333,porto alegre,GO
+cust_01693,uniq_cust_01693,29687,belo horizonte,MG
+cust_01694,uniq_cust_01694,68981,porto alegre,PR
+cust_01695,uniq_cust_01695,72530,sao paulo,SP
+cust_01696,uniq_cust_01696,39793,belo horizonte,MG
+cust_01697,uniq_cust_01697,08313,rio de janeiro,RJ
+cust_01698,uniq_cust_01698,68882,porto alegre,RS
+cust_01699,uniq_cust_01699,50626,rio de janeiro,RJ
+cust_01700,uniq_cust_01700,49465,rio de janeiro,RJ
+cust_01701,uniq_cust_01701,05858,porto alegre,BA
+cust_01702,uniq_cust_01702,42119,porto alegre,RS
+cust_01703,uniq_cust_01703,25414,porto alegre,PE
+cust_01704,uniq_cust_01704,65118,sao paulo,SP
+cust_01705,uniq_cust_01705,37010,sao paulo,SP
+cust_01706,uniq_cust_01706,56949,rio de janeiro,RJ
+cust_01707,uniq_cust_01707,17396,rio de janeiro,RJ
+cust_01708,uniq_cust_01708,31052,sao paulo,SP
+cust_01709,uniq_cust_01709,54756,belo horizonte,MG
+cust_01710,uniq_cust_01710,63651,sao paulo,SP
+cust_01711,uniq_cust_01711,24905,porto alegre,BA
+cust_01712,uniq_cust_01712,85720,sao paulo,SP
+cust_01713,uniq_cust_01713,47519,porto alegre,DF
+cust_01714,uniq_cust_01714,51157,porto alegre,GO
+cust_01715,uniq_cust_01715,24969,porto alegre,PR
+cust_01716,uniq_cust_01716,45848,porto alegre,DF
+cust_01717,uniq_cust_01717,04237,belo horizonte,MG
+cust_01718,uniq_cust_01718,94818,porto alegre,PR
+cust_01719,uniq_cust_01719,71406,rio de janeiro,RJ
+cust_01720,uniq_cust_01720,09959,rio de janeiro,RJ
+cust_01721,uniq_cust_01721,82162,belo horizonte,MG
+cust_01722,uniq_cust_01722,36480,porto alegre,RS
+cust_01723,uniq_cust_01723,07487,sao paulo,SP
+cust_01724,uniq_cust_01724,46488,porto alegre,SC
+cust_01725,uniq_cust_01725,32319,sao paulo,SP
+cust_01726,uniq_cust_01726,47613,rio de janeiro,RJ
+cust_01727,uniq_cust_00002,09907,porto alegre,PR
+cust_01728,uniq_cust_01728,60413,porto alegre,PR
+cust_01729,uniq_cust_00047,48151,rio de janeiro,RJ
+cust_01730,uniq_cust_01730,89317,sao paulo,SP
+cust_01731,uniq_cust_01731,44048,belo horizonte,MG
+cust_01732,uniq_cust_01732,53616,porto alegre,SC
+cust_01733,uniq_cust_00266,80136,sao paulo,SP
+cust_01734,uniq_cust_01734,81229,porto alegre,DF
+cust_01735,uniq_cust_01735,51490,porto alegre,DF
+cust_01736,uniq_cust_01736,02224,porto alegre,SC
+cust_01737,uniq_cust_01737,30104,porto alegre,SC
+cust_01738,uniq_cust_01738,48733,porto alegre,BA
+cust_01739,uniq_cust_01739,46996,sao paulo,SP
+cust_01740,uniq_cust_01740,56586,sao paulo,SP
+cust_01741,uniq_cust_01741,77290,belo horizonte,MG
+cust_01742,uniq_cust_01742,64176,porto alegre,BA
+cust_01743,uniq_cust_01743,72694,porto alegre,GO
+cust_01744,uniq_cust_01744,98416,sao paulo,SP
+cust_01745,uniq_cust_01745,07350,porto alegre,SC
+cust_01746,uniq_cust_01746,22782,sao paulo,SP
+cust_01747,uniq_cust_01747,81320,porto alegre,SC
+cust_01748,uniq_cust_01748,21595,porto alegre,PE
+cust_01749,uniq_cust_01749,65593,porto alegre,PE
+cust_01750,uniq_cust_01750,52268,belo horizonte,MG
+cust_01751,uniq_cust_01751,90851,porto alegre,SC
+cust_01752,uniq_cust_01752,45604,sao paulo,SP
+cust_01753,uniq_cust_00189,87313,sao paulo,SP
+cust_01754,uniq_cust_01754,29528,porto alegre,SC
+cust_01755,uniq_cust_01755,31686,porto alegre,RS
+cust_01756,uniq_cust_01756,42382,sao paulo,SP
+cust_01757,uniq_cust_01757,25213,porto alegre,GO
+cust_01758,uniq_cust_01758,75264,belo horizonte,MG
+cust_01759,uniq_cust_01759,56694,belo horizonte,MG
+cust_01760,uniq_cust_01760,98582,porto alegre,DF
+cust_01761,uniq_cust_01761,21426,belo horizonte,MG
+cust_01762,uniq_cust_01762,08564,belo horizonte,MG
+cust_01763,uniq_cust_01763,61744,porto alegre,PR
+cust_01764,uniq_cust_01764,10406,belo horizonte,MG
+cust_01765,uniq_cust_01765,12735,porto alegre,BA
+cust_01766,uniq_cust_01766,70468,sao paulo,SP
+cust_01767,uniq_cust_01767,57685,rio de janeiro,RJ
+cust_01768,uniq_cust_01768,53586,sao paulo,SP
+cust_01769,uniq_cust_01769,46312,sao paulo,SP
+cust_01770,uniq_cust_01770,99148,porto alegre,RS
+cust_01771,uniq_cust_01771,32775,porto alegre,PE
+cust_01772,uniq_cust_01772,20344,rio de janeiro,RJ
+cust_01773,uniq_cust_01773,01836,porto alegre,GO
+cust_01774,uniq_cust_01774,46950,sao paulo,SP
+cust_01775,uniq_cust_01775,59125,porto alegre,SC
+cust_01776,uniq_cust_01776,71190,porto alegre,DF
+cust_01777,uniq_cust_01777,37992,sao paulo,SP
+cust_01778,uniq_cust_01778,54090,porto alegre,DF
+cust_01779,uniq_cust_01779,44284,porto alegre,PE
+cust_01780,uniq_cust_01780,38367,belo horizonte,MG
+cust_01781,uniq_cust_01781,08652,sao paulo,SP
+cust_01782,uniq_cust_01782,50335,rio de janeiro,RJ
+cust_01783,uniq_cust_01783,41049,porto alegre,PE
+cust_01784,uniq_cust_01784,11261,belo horizonte,MG
+cust_01785,uniq_cust_01785,21732,porto alegre,SC
+cust_01786,uniq_cust_01786,40911,porto alegre,PE
+cust_01787,uniq_cust_01787,34033,sao paulo,SP
+cust_01788,uniq_cust_01788,45983,porto alegre,DF
+cust_01789,uniq_cust_01789,09388,porto alegre,PR
+cust_01790,uniq_cust_01790,46301,belo horizonte,MG
+cust_01791,uniq_cust_01791,49012,belo horizonte,MG
+cust_01792,uniq_cust_01792,96080,porto alegre,PR
+cust_01793,uniq_cust_01793,38284,sao paulo,SP
+cust_01794,uniq_cust_01794,90129,belo horizonte,MG
+cust_01795,uniq_cust_01795,70461,porto alegre,SC
+cust_01796,uniq_cust_01796,14894,sao paulo,SP
+cust_01797,uniq_cust_01797,97694,rio de janeiro,RJ
+cust_01798,uniq_cust_00220,05333,rio de janeiro,RJ
+cust_01799,uniq_cust_01799,62667,rio de janeiro,RJ
+cust_01800,uniq_cust_00200,98944,belo horizonte,MG
+cust_01801,uniq_cust_01801,17330,porto alegre,GO
+cust_01802,uniq_cust_01802,07163,porto alegre,PR
+cust_01803,uniq_cust_00075,72258,porto alegre,BA
+cust_01804,uniq_cust_00257,43903,porto alegre,DF
+cust_01805,uniq_cust_01805,75521,sao paulo,SP
+cust_01806,uniq_cust_01806,94493,belo horizonte,MG
+cust_01807,uniq_cust_01807,48605,sao paulo,SP
+cust_01808,uniq_cust_01808,18684,porto alegre,SC
+cust_01809,uniq_cust_01809,72139,porto alegre,BA
+cust_01810,uniq_cust_01810,71543,sao paulo,SP
+cust_01811,uniq_cust_01811,49204,belo horizonte,MG
+cust_01812,uniq_cust_01812,72863,porto alegre,RS
+cust_01813,uniq_cust_01813,08827,sao paulo,SP
+cust_01814,uniq_cust_00175,01745,rio de janeiro,RJ
+cust_01815,uniq_cust_01815,61429,belo horizonte,MG
+cust_01816,uniq_cust_01816,87144,sao paulo,SP
+cust_01817,uniq_cust_01817,47453,rio de janeiro,RJ
+cust_01818,uniq_cust_01818,47141,rio de janeiro,RJ
+cust_01819,uniq_cust_01819,44564,rio de janeiro,RJ
+cust_01820,uniq_cust_01820,53510,rio de janeiro,RJ
+cust_01821,uniq_cust_01821,32082,porto alegre,RS
+cust_01822,uniq_cust_01822,94697,belo horizonte,MG
+cust_01823,uniq_cust_01823,03658,porto alegre,PR
+cust_01824,uniq_cust_01824,86665,rio de janeiro,RJ
+cust_01825,uniq_cust_01825,23169,porto alegre,PR
+cust_01826,uniq_cust_01826,69038,porto alegre,DF
+cust_01827,uniq_cust_01827,62814,rio de janeiro,RJ
+cust_01828,uniq_cust_01828,50228,porto alegre,RS
+cust_01829,uniq_cust_01829,24951,porto alegre,DF
+cust_01830,uniq_cust_01830,43148,sao paulo,SP
+cust_01831,uniq_cust_01831,76500,porto alegre,PR
+cust_01832,uniq_cust_01832,71779,porto alegre,PR
+cust_01833,uniq_cust_01833,07192,porto alegre,SC
+cust_01834,uniq_cust_01834,49516,rio de janeiro,RJ
+cust_01835,uniq_cust_01835,87319,porto alegre,GO
+cust_01836,uniq_cust_01836,66304,sao paulo,SP
+cust_01837,uniq_cust_01837,50538,porto alegre,BA
+cust_01838,uniq_cust_01838,99735,belo horizonte,MG
+cust_01839,uniq_cust_01839,03065,sao paulo,SP
+cust_01840,uniq_cust_01840,57838,porto alegre,GO
+cust_01841,uniq_cust_01841,50643,sao paulo,SP
+cust_01842,uniq_cust_01842,71593,belo horizonte,MG
+cust_01843,uniq_cust_01843,96029,porto alegre,DF
+cust_01844,uniq_cust_01844,11297,sao paulo,SP
+cust_01845,uniq_cust_01845,98028,rio de janeiro,RJ
+cust_01846,uniq_cust_01846,56519,sao paulo,SP
+cust_01847,uniq_cust_01847,70616,porto alegre,PR
+cust_01848,uniq_cust_01848,38460,porto alegre,SC
+cust_01849,uniq_cust_01849,14075,belo horizonte,MG
+cust_01850,uniq_cust_01850,56593,porto alegre,PR
+cust_01851,uniq_cust_01851,72434,porto alegre,PE
+cust_01852,uniq_cust_01852,15221,porto alegre,GO
+cust_01853,uniq_cust_01853,48043,rio de janeiro,RJ
+cust_01854,uniq_cust_01854,32567,porto alegre,RS
+cust_01855,uniq_cust_01855,70422,porto alegre,BA
+cust_01856,uniq_cust_01856,19352,sao paulo,SP
+cust_01857,uniq_cust_00232,46545,sao paulo,SP
+cust_01858,uniq_cust_01858,87220,belo horizonte,MG
+cust_01859,uniq_cust_01859,13182,porto alegre,RS
+cust_01860,uniq_cust_01860,58518,sao paulo,SP
+cust_01861,uniq_cust_01861,40436,sao paulo,SP
+cust_01862,uniq_cust_01862,38861,sao paulo,SP
+cust_01863,uniq_cust_01863,83807,rio de janeiro,RJ
+cust_01864,uniq_cust_01864,09475,porto alegre,DF
+cust_01865,uniq_cust_01865,39048,sao paulo,SP
+cust_01866,uniq_cust_01866,68037,porto alegre,PE
+cust_01867,uniq_cust_01867,94722,rio de janeiro,RJ
+cust_01868,uniq_cust_01868,55267,porto alegre,PE
+cust_01869,uniq_cust_01869,35593,porto alegre,SC
+cust_01870,uniq_cust_01870,60159,porto alegre,DF
+cust_01871,uniq_cust_01871,45409,porto alegre,RS
+cust_01872,uniq_cust_01872,13638,sao paulo,SP
+cust_01873,uniq_cust_01873,55950,porto alegre,PE
+cust_01874,uniq_cust_00298,18898,porto alegre,DF
+cust_01875,uniq_cust_01875,38070,sao paulo,SP
+cust_01876,uniq_cust_01876,49172,rio de janeiro,RJ
+cust_01877,uniq_cust_01877,45144,porto alegre,PR
+cust_01878,uniq_cust_01878,63795,porto alegre,SC
+cust_01879,uniq_cust_01879,85167,rio de janeiro,RJ
+cust_01880,uniq_cust_01880,04268,belo horizonte,MG
+cust_01881,uniq_cust_01881,24647,porto alegre,RS
+cust_01882,uniq_cust_01882,64065,rio de janeiro,RJ
+cust_01883,uniq_cust_01883,26410,porto alegre,GO
+cust_01884,uniq_cust_01884,13086,porto alegre,GO
+cust_01885,uniq_cust_01885,12359,rio de janeiro,RJ
+cust_01886,uniq_cust_01886,34961,rio de janeiro,RJ
+cust_01887,uniq_cust_01887,08728,porto alegre,GO
+cust_01888,uniq_cust_01888,96792,porto alegre,PR
+cust_01889,uniq_cust_01889,75487,belo horizonte,MG
+cust_01890,uniq_cust_01890,80808,porto alegre,PR
+cust_01891,uniq_cust_01891,10341,rio de janeiro,RJ
+cust_01892,uniq_cust_01892,32257,belo horizonte,MG
+cust_01893,uniq_cust_01893,96365,rio de janeiro,RJ
+cust_01894,uniq_cust_01894,34107,porto alegre,DF
+cust_01895,uniq_cust_01895,63579,porto alegre,SC
+cust_01896,uniq_cust_01896,36391,porto alegre,PR
+cust_01897,uniq_cust_01897,08702,sao paulo,SP
+cust_01898,uniq_cust_01898,50510,porto alegre,BA
+cust_01899,uniq_cust_01899,91952,belo horizonte,MG
+cust_01900,uniq_cust_01900,82391,porto alegre,PE
+cust_01901,uniq_cust_01901,36879,porto alegre,GO
+cust_01902,uniq_cust_01902,66384,sao paulo,SP
+cust_01903,uniq_cust_00161,80101,porto alegre,PE
+cust_01904,uniq_cust_01904,38594,porto alegre,PE
+cust_01905,uniq_cust_01905,74620,sao paulo,SP
+cust_01906,uniq_cust_01906,34212,porto alegre,GO
+cust_01907,uniq_cust_01907,40095,porto alegre,DF
+cust_01908,uniq_cust_01908,73105,porto alegre,RS
+cust_01909,uniq_cust_01909,59829,porto alegre,PR
+cust_01910,uniq_cust_00026,67395,belo horizonte,MG
+cust_01911,uniq_cust_01911,85426,sao paulo,SP
+cust_01912,uniq_cust_01912,78159,porto alegre,GO
+cust_01913,uniq_cust_01913,30311,porto alegre,GO
+cust_01914,uniq_cust_01914,72333,belo horizonte,MG
+cust_01915,uniq_cust_01915,13611,sao paulo,SP
+cust_01916,uniq_cust_01916,21918,belo horizonte,MG
+cust_01917,uniq_cust_01917,93641,porto alegre,GO
+cust_01918,uniq_cust_01918,49480,sao paulo,SP
+cust_01919,uniq_cust_01919,72494,porto alegre,DF
+cust_01920,uniq_cust_01920,43915,sao paulo,SP
+cust_01921,uniq_cust_01921,40798,porto alegre,BA
+cust_01922,uniq_cust_01922,24619,belo horizonte,MG
+cust_01923,uniq_cust_01923,77393,rio de janeiro,RJ
+cust_01924,uniq_cust_01924,37017,belo horizonte,MG
+cust_01925,uniq_cust_01925,90410,porto alegre,SC
+cust_01926,uniq_cust_01926,55291,sao paulo,SP
+cust_01927,uniq_cust_01927,22630,sao paulo,SP
+cust_01928,uniq_cust_01928,42305,porto alegre,PR
+cust_01929,uniq_cust_01929,11588,porto alegre,BA
+cust_01930,uniq_cust_01930,17038,belo horizonte,MG
+cust_01931,uniq_cust_00103,86395,porto alegre,PE
+cust_01932,uniq_cust_01932,32534,porto alegre,SC
+cust_01933,uniq_cust_01933,88990,porto alegre,BA
+cust_01934,uniq_cust_01934,44523,sao paulo,SP
+cust_01935,uniq_cust_01935,57623,porto alegre,RS
+cust_01936,uniq_cust_01936,59069,rio de janeiro,RJ
+cust_01937,uniq_cust_01937,18203,porto alegre,SC
+cust_01938,uniq_cust_01938,22284,sao paulo,SP
+cust_01939,uniq_cust_01939,98491,sao paulo,SP
+cust_01940,uniq_cust_01940,14031,porto alegre,SC
+cust_01941,uniq_cust_01941,61355,porto alegre,PE
+cust_01942,uniq_cust_00021,93778,belo horizonte,MG
+cust_01943,uniq_cust_01943,39105,sao paulo,SP
+cust_01944,uniq_cust_01944,92859,porto alegre,BA
+cust_01945,uniq_cust_01945,38127,sao paulo,SP
+cust_01946,uniq_cust_01946,17129,porto alegre,DF
+cust_01947,uniq_cust_01947,77875,porto alegre,BA
+cust_01948,uniq_cust_01948,88461,porto alegre,RS
+cust_01949,uniq_cust_01949,65111,porto alegre,PE
+cust_01950,uniq_cust_01950,34042,porto alegre,RS
+cust_01951,uniq_cust_01951,75959,sao paulo,SP
+cust_01952,uniq_cust_01952,83167,rio de janeiro,RJ
+cust_01953,uniq_cust_01953,14411,porto alegre,RS
+cust_01954,uniq_cust_00073,43843,belo horizonte,MG
+cust_01955,uniq_cust_01955,44687,belo horizonte,MG
+cust_01956,uniq_cust_01956,32527,sao paulo,SP
+cust_01957,uniq_cust_01957,06628,sao paulo,SP
+cust_01958,uniq_cust_01958,13843,belo horizonte,MG
+cust_01959,uniq_cust_01959,18908,sao paulo,SP
+cust_01960,uniq_cust_01960,29667,porto alegre,RS
+cust_01961,uniq_cust_01961,06063,porto alegre,SC
+cust_01962,uniq_cust_01962,17899,porto alegre,SC
+cust_01963,uniq_cust_01963,54958,porto alegre,DF
+cust_01964,uniq_cust_01964,03717,rio de janeiro,RJ
+cust_01965,uniq_cust_01965,38823,porto alegre,RS
+cust_01966,uniq_cust_01966,49572,porto alegre,RS
+cust_01967,uniq_cust_01967,51350,porto alegre,RS
+cust_01968,uniq_cust_01968,20479,porto alegre,PR
+cust_01969,uniq_cust_01969,39474,sao paulo,SP
+cust_01970,uniq_cust_01970,73073,porto alegre,GO
+cust_01971,uniq_cust_01971,60295,belo horizonte,MG
+cust_01972,uniq_cust_01972,73350,sao paulo,SP
+cust_01973,uniq_cust_01973,69063,belo horizonte,MG
+cust_01974,uniq_cust_01974,34884,sao paulo,SP
+cust_01975,uniq_cust_01975,79317,sao paulo,SP
+cust_01976,uniq_cust_00063,75019,porto alegre,DF
+cust_01977,uniq_cust_01977,69334,porto alegre,RS
+cust_01978,uniq_cust_01978,78316,porto alegre,GO
+cust_01979,uniq_cust_01979,85582,sao paulo,SP
+cust_01980,uniq_cust_01980,78423,porto alegre,RS
+cust_01981,uniq_cust_01981,81884,porto alegre,DF
+cust_01982,uniq_cust_01982,43420,porto alegre,GO
+cust_01983,uniq_cust_01983,65472,belo horizonte,MG
+cust_01984,uniq_cust_01984,80508,sao paulo,SP
+cust_01985,uniq_cust_01985,17466,belo horizonte,MG
+cust_01986,uniq_cust_01986,41161,porto alegre,RS
+cust_01987,uniq_cust_01987,54479,porto alegre,GO
+cust_01988,uniq_cust_01988,20111,porto alegre,BA
+cust_01989,uniq_cust_01989,62601,porto alegre,DF
+cust_01990,uniq_cust_01990,64919,belo horizonte,MG
+cust_01991,uniq_cust_01991,13065,sao paulo,SP
+cust_01992,uniq_cust_01992,51874,sao paulo,SP
+cust_01993,uniq_cust_01993,85456,sao paulo,SP
+cust_01994,uniq_cust_01994,37271,rio de janeiro,RJ
+cust_01995,uniq_cust_01995,42326,belo horizonte,MG
+cust_01996,uniq_cust_01996,49838,rio de janeiro,RJ
+cust_01997,uniq_cust_01997,52964,porto alegre,DF
+cust_01998,uniq_cust_01998,63751,sao paulo,SP
+cust_01999,uniq_cust_01999,06085,belo horizonte,MG
+cust_02000,uniq_cust_02000,10084,belo horizonte,MG
+cust_02001,uniq_cust_02000,08072,sao paulo,SP
+cust_02002,uniq_cust_00064,68442,porto alegre,GO
+cust_02003,uniq_cust_02000,65591,belo horizonte,MG
+cust_02004,uniq_cust_02000,55704,rio de janeiro,RJ
+cust_02005,uniq_cust_02000,18208,porto alegre,SC
+cust_02006,uniq_cust_02000,77783,rio de janeiro,RJ
+cust_02007,uniq_cust_02000,13762,porto alegre,RS
+cust_02008,uniq_cust_02000,12954,porto alegre,PR
+cust_02009,uniq_cust_00281,25418,belo horizonte,MG
+cust_02010,uniq_cust_02000,33909,belo horizonte,MG
+cust_02011,uniq_cust_02000,79670,porto alegre,BA
+cust_02012,uniq_cust_02000,09994,rio de janeiro,RJ
+cust_02013,uniq_cust_02000,21383,belo horizonte,MG
+cust_02014,uniq_cust_02000,96257,sao paulo,SP
+cust_02015,uniq_cust_02000,89716,sao paulo,SP
+cust_02016,uniq_cust_02000,07736,porto alegre,PE
+cust_02017,uniq_cust_02000,84988,porto alegre,BA
+cust_02018,uniq_cust_02000,68055,porto alegre,RS
+cust_02019,uniq_cust_02000,88597,belo horizonte,MG
+cust_02020,uniq_cust_02000,20129,sao paulo,SP
+cust_02021,uniq_cust_02000,19803,porto alegre,SC
+cust_02022,uniq_cust_02000,79331,porto alegre,RS
+cust_02023,uniq_cust_02000,88008,porto alegre,RS
+cust_02024,uniq_cust_02000,35853,sao paulo,SP
+cust_02025,uniq_cust_02000,02236,sao paulo,SP
+cust_02026,uniq_cust_02000,94992,porto alegre,PR
+cust_02027,uniq_cust_02000,57230,rio de janeiro,RJ
+cust_02028,uniq_cust_02000,73739,porto alegre,SC
+cust_02029,uniq_cust_02000,22367,porto alegre,GO
+cust_02030,uniq_cust_02000,81262,belo horizonte,MG
+cust_02031,uniq_cust_02000,36984,sao paulo,SP
+cust_02032,uniq_cust_00001,77454,belo horizonte,MG
+cust_02033,uniq_cust_02000,11384,porto alegre,PR
+cust_02034,uniq_cust_02000,19726,belo horizonte,MG
+cust_02035,uniq_cust_02000,50135,porto alegre,SC
+cust_02036,uniq_cust_02000,66818,porto alegre,RS
+cust_02037,uniq_cust_02000,93604,porto alegre,PE
+cust_02038,uniq_cust_02000,62897,porto alegre,BA
+cust_02039,uniq_cust_02000,46062,porto alegre,GO
+cust_02040,uniq_cust_00163,62690,porto alegre,PR
+cust_02041,uniq_cust_00021,97066,sao paulo,SP
+cust_02042,uniq_cust_02000,02904,rio de janeiro,RJ
+cust_02043,uniq_cust_02000,15960,porto alegre,PR
+cust_02044,uniq_cust_02000,37142,sao paulo,SP
+cust_02045,uniq_cust_02000,10210,porto alegre,GO
+cust_02046,uniq_cust_02000,48909,porto alegre,GO
+cust_02047,uniq_cust_02000,19309,belo horizonte,MG
+cust_02048,uniq_cust_02000,16916,rio de janeiro,RJ
+cust_02049,uniq_cust_02000,65579,belo horizonte,MG
+cust_02050,uniq_cust_02000,43492,rio de janeiro,RJ
+cust_02051,uniq_cust_02000,29809,porto alegre,RS
+cust_02052,uniq_cust_02000,46799,sao paulo,SP
+cust_02053,uniq_cust_02000,18615,porto alegre,RS
+cust_02054,uniq_cust_02000,70490,sao paulo,SP
+cust_02055,uniq_cust_02000,87351,porto alegre,PR
+cust_02056,uniq_cust_02000,36487,belo horizonte,MG
+cust_02057,uniq_cust_02000,05305,belo horizonte,MG
+cust_02058,uniq_cust_00266,85032,sao paulo,SP
+cust_02059,uniq_cust_02000,81150,porto alegre,PE
+cust_02060,uniq_cust_02000,37324,porto alegre,GO
+cust_02061,uniq_cust_02000,72467,rio de janeiro,RJ
+cust_02062,uniq_cust_02000,08333,porto alegre,RS
+cust_02063,uniq_cust_02000,63409,porto alegre,PE
+cust_02064,uniq_cust_02000,31294,belo horizonte,MG
+cust_02065,uniq_cust_02000,48817,belo horizonte,MG
+cust_02066,uniq_cust_02000,29564,porto alegre,PR
+cust_02067,uniq_cust_02000,30091,porto alegre,GO
+cust_02068,uniq_cust_02000,39186,porto alegre,GO
+cust_02069,uniq_cust_00194,51369,sao paulo,SP
+cust_02070,uniq_cust_02000,86818,porto alegre,PR
+cust_02071,uniq_cust_02000,14845,rio de janeiro,RJ
+cust_02072,uniq_cust_02000,99961,belo horizonte,MG
+cust_02073,uniq_cust_02000,34824,rio de janeiro,RJ
+cust_02074,uniq_cust_02000,26976,belo horizonte,MG
+cust_02075,uniq_cust_02000,75506,porto alegre,RS
+cust_02076,uniq_cust_02000,37214,porto alegre,DF
+cust_02077,uniq_cust_02000,52585,rio de janeiro,RJ
+cust_02078,uniq_cust_02000,08232,porto alegre,GO
+cust_02079,uniq_cust_02000,34280,rio de janeiro,RJ
+cust_02080,uniq_cust_02000,95418,porto alegre,PE
+cust_02081,uniq_cust_02000,05942,porto alegre,PE
+cust_02082,uniq_cust_02000,07417,belo horizonte,MG
+cust_02083,uniq_cust_00138,22479,sao paulo,SP
+cust_02084,uniq_cust_02000,82698,porto alegre,GO
+cust_02085,uniq_cust_02000,28833,porto alegre,DF
+cust_02086,uniq_cust_02000,29613,porto alegre,DF
+cust_02087,uniq_cust_02000,15154,rio de janeiro,RJ
+cust_02088,uniq_cust_00103,86418,rio de janeiro,RJ
+cust_02089,uniq_cust_02000,31699,sao paulo,SP
+cust_02090,uniq_cust_00200,42587,rio de janeiro,RJ
+cust_02091,uniq_cust_02000,61645,rio de janeiro,RJ
+cust_02092,uniq_cust_02000,19351,belo horizonte,MG
+cust_02093,uniq_cust_02000,34189,porto alegre,SC
+cust_02094,uniq_cust_02000,03043,porto alegre,SC
+cust_02095,uniq_cust_02000,69183,belo horizonte,MG
+cust_02096,uniq_cust_02000,35371,rio de janeiro,RJ
+cust_02097,uniq_cust_02000,96315,porto alegre,PE
+cust_02098,uniq_cust_02000,80190,sao paulo,SP
+cust_02099,uniq_cust_02000,52017,sao paulo,SP
+cust_02100,uniq_cust_02000,15586,porto alegre,GO
+cust_02101,uniq_cust_00167,54878,porto alegre,GO
+cust_02102,uniq_cust_02000,19932,porto alegre,GO
+cust_02103,uniq_cust_00175,60523,porto alegre,PR
+cust_02104,uniq_cust_02000,85068,porto alegre,GO
+cust_02105,uniq_cust_02000,79113,rio de janeiro,RJ
+cust_02106,uniq_cust_02000,79958,porto alegre,RS
+cust_02107,uniq_cust_02000,15799,porto alegre,BA
+cust_02108,uniq_cust_02000,76424,belo horizonte,MG
+cust_02109,uniq_cust_02000,50773,porto alegre,DF
+cust_02110,uniq_cust_02000,86752,porto alegre,SC
+cust_02111,uniq_cust_02000,29872,sao paulo,SP
+cust_02112,uniq_cust_02000,02239,sao paulo,SP
+cust_02113,uniq_cust_02000,08721,porto alegre,SC
+cust_02114,uniq_cust_02000,87834,porto alegre,BA
+cust_02115,uniq_cust_02000,63731,porto alegre,SC
+cust_02116,uniq_cust_02000,39621,belo horizonte,MG
+cust_02117,uniq_cust_02000,27438,sao paulo,SP
+cust_02118,uniq_cust_02000,28667,sao paulo,SP
+cust_02119,uniq_cust_02000,09607,porto alegre,PR
+cust_02120,uniq_cust_02000,38478,porto alegre,DF
+cust_02121,uniq_cust_02000,96710,belo horizonte,MG
+cust_02122,uniq_cust_02000,80645,porto alegre,PR
+cust_02123,uniq_cust_02000,26848,rio de janeiro,RJ
+cust_02124,uniq_cust_02000,85706,belo horizonte,MG
+cust_02125,uniq_cust_02000,95853,porto alegre,BA
+cust_02126,uniq_cust_02000,77868,sao paulo,SP
+cust_02127,uniq_cust_02000,39985,porto alegre,DF
+cust_02128,uniq_cust_02000,60772,porto alegre,DF
+cust_02129,uniq_cust_02000,03115,porto alegre,RS
+cust_02130,uniq_cust_00222,92631,belo horizonte,MG
+cust_02131,uniq_cust_02000,70241,porto alegre,PE
+cust_02132,uniq_cust_02000,91123,belo horizonte,MG
+cust_02133,uniq_cust_02000,83084,sao paulo,SP
+cust_02134,uniq_cust_02000,13773,sao paulo,SP
+cust_02135,uniq_cust_02000,41731,porto alegre,PR
+cust_02136,uniq_cust_02000,32812,belo horizonte,MG
+cust_02137,uniq_cust_02000,31737,belo horizonte,MG
+cust_02138,uniq_cust_02000,98492,sao paulo,SP
+cust_02139,uniq_cust_02000,36938,porto alegre,RS
+cust_02140,uniq_cust_02000,78530,sao paulo,SP
+cust_02141,uniq_cust_02000,78531,belo horizonte,MG
+cust_02142,uniq_cust_02000,99449,sao paulo,SP
+cust_02143,uniq_cust_00008,36840,porto alegre,RS
+cust_02144,uniq_cust_02000,30607,porto alegre,SC
+cust_02145,uniq_cust_00064,17785,porto alegre,GO
+cust_02146,uniq_cust_00057,57927,sao paulo,SP
+cust_02147,uniq_cust_02000,01444,porto alegre,PR
+cust_02148,uniq_cust_02000,85893,porto alegre,BA
+cust_02149,uniq_cust_02000,82882,rio de janeiro,RJ
+cust_02150,uniq_cust_02000,98721,belo horizonte,MG
+cust_02151,uniq_cust_00065,35241,porto alegre,SC
+cust_02152,uniq_cust_02000,42280,belo horizonte,MG
+cust_02153,uniq_cust_02000,76006,belo horizonte,MG
+cust_02154,uniq_cust_02000,61972,porto alegre,PE
+cust_02155,uniq_cust_02000,77406,porto alegre,GO
+cust_02156,uniq_cust_02000,35938,belo horizonte,MG
+cust_02157,uniq_cust_02000,21602,sao paulo,SP
+cust_02158,uniq_cust_02000,78086,porto alegre,PE
+cust_02159,uniq_cust_02000,14556,belo horizonte,MG
+cust_02160,uniq_cust_02000,73922,porto alegre,BA
+cust_02161,uniq_cust_02000,71041,sao paulo,SP
+cust_02162,uniq_cust_02000,53596,porto alegre,PE
+cust_02163,uniq_cust_02000,59211,belo horizonte,MG
+cust_02164,uniq_cust_02000,16265,porto alegre,PR
+cust_02165,uniq_cust_02000,10761,porto alegre,DF
+cust_02166,uniq_cust_02000,92812,porto alegre,RS
+cust_02167,uniq_cust_02000,43501,porto alegre,BA
+cust_02168,uniq_cust_02000,93788,belo horizonte,MG
+cust_02169,uniq_cust_02000,79201,belo horizonte,MG
+cust_02170,uniq_cust_02000,01427,porto alegre,RS
+cust_02171,uniq_cust_02000,64039,sao paulo,SP
+cust_02172,uniq_cust_00287,90929,porto alegre,BA
+cust_02173,uniq_cust_02000,24809,sao paulo,SP
+cust_02174,uniq_cust_02000,76726,sao paulo,SP
+cust_02175,uniq_cust_02000,06336,belo horizonte,MG
+cust_02176,uniq_cust_02000,68324,sao paulo,SP
+cust_02177,uniq_cust_02000,21742,porto alegre,PE
+cust_02178,uniq_cust_02000,31420,sao paulo,SP
+cust_02179,uniq_cust_02000,77252,porto alegre,SC
+cust_02180,uniq_cust_02000,74393,belo horizonte,MG
+cust_02181,uniq_cust_00253,49576,porto alegre,PR
+cust_02182,uniq_cust_02000,91300,porto alegre,RS
+cust_02183,uniq_cust_02000,09992,rio de janeiro,RJ
+cust_02184,uniq_cust_02000,70530,porto alegre,DF
+cust_02185,uniq_cust_02000,43518,belo horizonte,MG
+cust_02186,uniq_cust_02000,78614,belo horizonte,MG
+cust_02187,uniq_cust_02000,88828,porto alegre,BA
+cust_02188,uniq_cust_02000,07981,sao paulo,SP
+cust_02189,uniq_cust_02000,71662,porto alegre,PR
+cust_02190,uniq_cust_02000,14677,sao paulo,SP
+cust_02191,uniq_cust_02000,50415,porto alegre,PR
+cust_02192,uniq_cust_02000,18942,sao paulo,SP
+cust_02193,uniq_cust_02000,54110,porto alegre,GO
+cust_02194,uniq_cust_00052,15431,rio de janeiro,RJ
+cust_02195,uniq_cust_02000,66372,rio de janeiro,RJ
+cust_02196,uniq_cust_00267,43632,sao paulo,SP
+cust_02197,uniq_cust_02000,06795,porto alegre,PR
+cust_02198,uniq_cust_00056,49657,porto alegre,RS
+cust_02199,uniq_cust_02000,89398,porto alegre,SC
+cust_02200,uniq_cust_02000,33010,porto alegre,RS
+cust_02201,uniq_cust_02000,28896,porto alegre,GO
+cust_02202,uniq_cust_02000,25646,sao paulo,SP
+cust_02203,uniq_cust_02000,52647,porto alegre,PR
+cust_02204,uniq_cust_02000,56887,belo horizonte,MG
+cust_02205,uniq_cust_02000,69372,sao paulo,SP
+cust_02206,uniq_cust_02000,55662,sao paulo,SP
+cust_02207,uniq_cust_02000,60667,sao paulo,SP
+cust_02208,uniq_cust_02000,52021,porto alegre,GO
+cust_02209,uniq_cust_02000,64255,porto alegre,PR
+cust_02210,uniq_cust_02000,27748,rio de janeiro,RJ
+cust_02211,uniq_cust_02000,62694,porto alegre,DF
+cust_02212,uniq_cust_00058,08132,belo horizonte,MG
+cust_02213,uniq_cust_02000,64315,porto alegre,PE
+cust_02214,uniq_cust_02000,75764,porto alegre,DF
+cust_02215,uniq_cust_02000,44656,porto alegre,PR
+cust_02216,uniq_cust_02000,80284,belo horizonte,MG
+cust_02217,uniq_cust_02000,34736,porto alegre,PR
+cust_02218,uniq_cust_02000,72342,belo horizonte,MG
+cust_02219,uniq_cust_02000,76874,porto alegre,GO
+cust_02220,uniq_cust_02000,61390,porto alegre,PR
+cust_02221,uniq_cust_02000,25899,rio de janeiro,RJ
+cust_02222,uniq_cust_02000,94192,porto alegre,PR
+cust_02223,uniq_cust_02000,22755,porto alegre,GO
+cust_02224,uniq_cust_02000,66173,porto alegre,SC
+cust_02225,uniq_cust_02000,76556,sao paulo,SP
+cust_02226,uniq_cust_02000,88798,porto alegre,RS
+cust_02227,uniq_cust_00288,88999,rio de janeiro,RJ
+cust_02228,uniq_cust_02000,30974,porto alegre,SC
+cust_02229,uniq_cust_02000,28658,rio de janeiro,RJ
+cust_02230,uniq_cust_02000,31257,belo horizonte,MG
+cust_02231,uniq_cust_02000,03925,rio de janeiro,RJ
+cust_02232,uniq_cust_02000,50865,porto alegre,RS
+cust_02233,uniq_cust_02000,50463,sao paulo,SP
+cust_02234,uniq_cust_00119,06822,porto alegre,PR
+cust_02235,uniq_cust_02000,19555,porto alegre,SC
+cust_02236,uniq_cust_02000,98553,porto alegre,GO
+cust_02237,uniq_cust_02000,66032,porto alegre,PE
+cust_02238,uniq_cust_02000,67289,rio de janeiro,RJ
+cust_02239,uniq_cust_02000,30817,porto alegre,PR
+cust_02240,uniq_cust_02000,29156,porto alegre,BA
+cust_02241,uniq_cust_02000,34562,porto alegre,BA
+cust_02242,uniq_cust_02000,16457,belo horizonte,MG
+cust_02243,uniq_cust_02000,60631,rio de janeiro,RJ
+cust_02244,uniq_cust_02000,55748,porto alegre,PE
+cust_02245,uniq_cust_02000,31470,porto alegre,PE
+cust_02246,uniq_cust_02000,62411,porto alegre,BA
+cust_02247,uniq_cust_02000,32871,sao paulo,SP
+cust_02248,uniq_cust_02000,43181,sao paulo,SP
+cust_02249,uniq_cust_02000,69481,porto alegre,SC
+cust_02250,uniq_cust_02000,93214,porto alegre,BA
+cust_02251,uniq_cust_02000,77938,porto alegre,DF
+cust_02252,uniq_cust_02000,85177,porto alegre,RS
+cust_02253,uniq_cust_02000,32424,sao paulo,SP
+cust_02254,uniq_cust_00116,38922,porto alegre,SC
+cust_02255,uniq_cust_02000,11283,sao paulo,SP
+cust_02256,uniq_cust_02000,36818,belo horizonte,MG
+cust_02257,uniq_cust_02000,68404,porto alegre,DF
+cust_02258,uniq_cust_02000,96283,porto alegre,SC
+cust_02259,uniq_cust_02000,91379,porto alegre,SC
+cust_02260,uniq_cust_02000,46975,porto alegre,SC
+cust_02261,uniq_cust_02000,67415,belo horizonte,MG
+cust_02262,uniq_cust_02000,77809,sao paulo,SP
+cust_02263,uniq_cust_02000,46292,rio de janeiro,RJ
+cust_02264,uniq_cust_02000,30987,porto alegre,SC
+cust_02265,uniq_cust_02000,61657,porto alegre,PR
+cust_02266,uniq_cust_02000,42985,belo horizonte,MG
+cust_02267,uniq_cust_02000,23811,porto alegre,PE
+cust_02268,uniq_cust_02000,11004,belo horizonte,MG
+cust_02269,uniq_cust_02000,07982,porto alegre,PE
+cust_02270,uniq_cust_02000,19960,porto alegre,BA
+cust_02271,uniq_cust_02000,60756,rio de janeiro,RJ
+cust_02272,uniq_cust_02000,22254,rio de janeiro,RJ
+cust_02273,uniq_cust_02000,95272,rio de janeiro,RJ
+cust_02274,uniq_cust_02000,12008,porto alegre,PR
+cust_02275,uniq_cust_02000,12908,belo horizonte,MG
+cust_02276,uniq_cust_02000,08585,porto alegre,SC
+cust_02277,uniq_cust_02000,22606,sao paulo,SP
+cust_02278,uniq_cust_02000,80398,porto alegre,DF
+cust_02279,uniq_cust_02000,99784,porto alegre,BA
+cust_02280,uniq_cust_02000,16155,porto alegre,RS
+cust_02281,uniq_cust_02000,58107,rio de janeiro,RJ
+cust_02282,uniq_cust_02000,49863,porto alegre,GO
+cust_02283,uniq_cust_02000,35340,porto alegre,SC
+cust_02284,uniq_cust_02000,12469,sao paulo,SP
+cust_02285,uniq_cust_02000,31067,porto alegre,SC
+cust_02286,uniq_cust_02000,03405,belo horizonte,MG
+cust_02287,uniq_cust_02000,19260,belo horizonte,MG
+cust_02288,uniq_cust_02000,75584,belo horizonte,MG
+cust_02289,uniq_cust_02000,39436,rio de janeiro,RJ
+cust_02290,uniq_cust_02000,53775,rio de janeiro,RJ
+cust_02291,uniq_cust_02000,81731,sao paulo,SP
+cust_02292,uniq_cust_02000,29281,porto alegre,PR
+cust_02293,uniq_cust_02000,49974,porto alegre,PR
+cust_02294,uniq_cust_02000,06947,porto alegre,SC
+cust_02295,uniq_cust_02000,99886,porto alegre,GO
+cust_02296,uniq_cust_02000,17780,sao paulo,SP
+cust_02297,uniq_cust_02000,30865,sao paulo,SP
+cust_02298,uniq_cust_02000,09860,porto alegre,PR
+cust_02299,uniq_cust_02000,86464,porto alegre,SC
+cust_02300,uniq_cust_02000,66307,rio de janeiro,RJ
+cust_02301,uniq_cust_02000,32600,porto alegre,PE
+cust_02302,uniq_cust_02000,87985,sao paulo,SP
+cust_02303,uniq_cust_02000,04575,porto alegre,SC
+cust_02304,uniq_cust_00176,53429,porto alegre,DF
+cust_02305,uniq_cust_02000,13313,porto alegre,BA
+cust_02306,uniq_cust_02000,75696,porto alegre,RS
+cust_02307,uniq_cust_02000,22655,rio de janeiro,RJ
+cust_02308,uniq_cust_02000,23909,rio de janeiro,RJ
+cust_02309,uniq_cust_02000,72870,porto alegre,RS
+cust_02310,uniq_cust_02000,42815,porto alegre,PE
+cust_02311,uniq_cust_02000,83665,rio de janeiro,RJ
+cust_02312,uniq_cust_02000,74346,porto alegre,BA
+cust_02313,uniq_cust_02000,12900,porto alegre,BA
+cust_02314,uniq_cust_02000,14204,rio de janeiro,RJ
+cust_02315,uniq_cust_02000,49671,porto alegre,RS
+cust_02316,uniq_cust_02000,35497,rio de janeiro,RJ
+cust_02317,uniq_cust_02000,36234,belo horizonte,MG
+cust_02318,uniq_cust_00127,88770,belo horizonte,MG
+cust_02319,uniq_cust_02000,58654,sao paulo,SP
+cust_02320,uniq_cust_02000,57864,rio de janeiro,RJ
+cust_02321,uniq_cust_02000,59970,sao paulo,SP
+cust_02322,uniq_cust_02000,69762,belo horizonte,MG
+cust_02323,uniq_cust_02000,38965,porto alegre,GO
+cust_02324,uniq_cust_02000,63796,porto alegre,BA
+cust_02325,uniq_cust_00288,82481,sao paulo,SP
+cust_02326,uniq_cust_02000,80137,porto alegre,BA
+cust_02327,uniq_cust_02000,98641,belo horizonte,MG
+cust_02328,uniq_cust_02000,64551,sao paulo,SP
+cust_02329,uniq_cust_02000,63845,belo horizonte,MG
+cust_02330,uniq_cust_02000,34025,porto alegre,PR
+cust_02331,uniq_cust_02000,23534,porto alegre,DF
+cust_02332,uniq_cust_02000,88573,sao paulo,SP
+cust_02333,uniq_cust_02000,75186,sao paulo,SP
+cust_02334,uniq_cust_02000,46614,belo horizonte,MG
+cust_02335,uniq_cust_02000,44028,porto alegre,PR
+cust_02336,uniq_cust_02000,80319,belo horizonte,MG
+cust_02337,uniq_cust_02000,84416,belo horizonte,MG
+cust_02338,uniq_cust_02000,20491,sao paulo,SP
+cust_02339,uniq_cust_02000,53389,porto alegre,SC
+cust_02340,uniq_cust_02000,22604,porto alegre,RS
+cust_02341,uniq_cust_02000,74622,porto alegre,BA
+cust_02342,uniq_cust_00272,84281,porto alegre,DF
+cust_02343,uniq_cust_02000,93907,sao paulo,SP
+cust_02344,uniq_cust_00214,91686,sao paulo,SP
+cust_02345,uniq_cust_02000,37123,porto alegre,RS
+cust_02346,uniq_cust_02000,57509,sao paulo,SP
+cust_02347,uniq_cust_00251,23477,belo horizonte,MG
+cust_02348,uniq_cust_02000,79001,porto alegre,SC
+cust_02349,uniq_cust_00194,36183,rio de janeiro,RJ
+cust_02350,uniq_cust_02000,53581,belo horizonte,MG
+cust_02351,uniq_cust_02000,71991,porto alegre,PR
+cust_02352,uniq_cust_02000,59924,porto alegre,BA
+cust_02353,uniq_cust_02000,72712,porto alegre,GO
+cust_02354,uniq_cust_02000,13871,belo horizonte,MG
+cust_02355,uniq_cust_02000,21569,sao paulo,SP
+cust_02356,uniq_cust_02000,09102,rio de janeiro,RJ
+cust_02357,uniq_cust_00291,37063,sao paulo,SP
+cust_02358,uniq_cust_02000,52834,porto alegre,RS
+cust_02359,uniq_cust_02000,81238,sao paulo,SP
+cust_02360,uniq_cust_02000,58724,porto alegre,BA
+cust_02361,uniq_cust_02000,52368,rio de janeiro,RJ
+cust_02362,uniq_cust_02000,81035,belo horizonte,MG
+cust_02363,uniq_cust_02000,61598,porto alegre,BA
+cust_02364,uniq_cust_00039,58655,sao paulo,SP
+cust_02365,uniq_cust_02000,60981,belo horizonte,MG
+cust_02366,uniq_cust_02000,32296,porto alegre,DF
+cust_02367,uniq_cust_00083,52152,belo horizonte,MG
+cust_02368,uniq_cust_02000,26410,porto alegre,DF
+cust_02369,uniq_cust_02000,51037,porto alegre,RS
+cust_02370,uniq_cust_02000,14814,porto alegre,SC
+cust_02371,uniq_cust_02000,77421,rio de janeiro,RJ
+cust_02372,uniq_cust_02000,38555,porto alegre,RS
+cust_02373,uniq_cust_02000,02546,porto alegre,RS
+cust_02374,uniq_cust_02000,91166,belo horizonte,MG
+cust_02375,uniq_cust_00077,67329,porto alegre,BA
+cust_02376,uniq_cust_02000,36102,porto alegre,PR
+cust_02377,uniq_cust_02000,68076,belo horizonte,MG
+cust_02378,uniq_cust_02000,71222,sao paulo,SP
+cust_02379,uniq_cust_02000,12634,porto alegre,PE
+cust_02380,uniq_cust_02000,23451,porto alegre,BA
+cust_02381,uniq_cust_00108,12288,porto alegre,GO
+cust_02382,uniq_cust_02000,46242,sao paulo,SP
+cust_02383,uniq_cust_00096,79633,porto alegre,GO
+cust_02384,uniq_cust_00278,60985,porto alegre,GO
+cust_02385,uniq_cust_02000,48600,porto alegre,PR
+cust_02386,uniq_cust_02000,90260,belo horizonte,MG
+cust_02387,uniq_cust_02000,65116,porto alegre,SC
+cust_02388,uniq_cust_02000,56695,porto alegre,GO
+cust_02389,uniq_cust_02000,51282,belo horizonte,MG
+cust_02390,uniq_cust_02000,30320,porto alegre,PE
+cust_02391,uniq_cust_02000,55741,rio de janeiro,RJ
+cust_02392,uniq_cust_00043,59936,belo horizonte,MG
+cust_02393,uniq_cust_02000,04659,porto alegre,RS
+cust_02394,uniq_cust_02000,64508,porto alegre,SC
+cust_02395,uniq_cust_02000,11237,rio de janeiro,RJ
+cust_02396,uniq_cust_02000,64032,rio de janeiro,RJ
+cust_02397,uniq_cust_00097,88052,rio de janeiro,RJ
+cust_02398,uniq_cust_02000,79841,rio de janeiro,RJ
+cust_02399,uniq_cust_02000,26971,porto alegre,RS
+cust_02400,uniq_cust_02000,28059,porto alegre,DF
+cust_02401,uniq_cust_02000,80306,porto alegre,BA
+cust_02402,uniq_cust_02000,34698,sao paulo,SP
+cust_02403,uniq_cust_02000,93578,sao paulo,SP
+cust_02404,uniq_cust_02000,16061,rio de janeiro,RJ
+cust_02405,uniq_cust_02000,67936,porto alegre,GO
+cust_02406,uniq_cust_02000,10034,rio de janeiro,RJ
+cust_02407,uniq_cust_02000,08855,rio de janeiro,RJ
+cust_02408,uniq_cust_02000,79969,porto alegre,GO
+cust_02409,uniq_cust_02000,69328,porto alegre,PE
+cust_02410,uniq_cust_02000,09240,sao paulo,SP
+cust_02411,uniq_cust_02000,23499,porto alegre,GO
+cust_02412,uniq_cust_02000,90262,porto alegre,DF
+cust_02413,uniq_cust_02000,05992,porto alegre,PR
+cust_02414,uniq_cust_02000,60312,porto alegre,DF
+cust_02415,uniq_cust_02000,99109,porto alegre,PR
+cust_02416,uniq_cust_02000,39567,porto alegre,GO
+cust_02417,uniq_cust_02000,18060,porto alegre,DF
+cust_02418,uniq_cust_02000,59226,porto alegre,PE
+cust_02419,uniq_cust_02000,76716,sao paulo,SP
+cust_02420,uniq_cust_00054,65369,sao paulo,SP
+cust_02421,uniq_cust_02000,85338,porto alegre,GO
+cust_02422,uniq_cust_02000,92561,belo horizonte,MG
+cust_02423,uniq_cust_02000,77672,sao paulo,SP
+cust_02424,uniq_cust_02000,05041,porto alegre,BA
+cust_02425,uniq_cust_02000,48541,belo horizonte,MG
+cust_02426,uniq_cust_02000,80859,rio de janeiro,RJ
+cust_02427,uniq_cust_02000,30760,porto alegre,GO
+cust_02428,uniq_cust_02000,91178,sao paulo,SP
+cust_02429,uniq_cust_02000,64271,sao paulo,SP
+cust_02430,uniq_cust_02000,14546,porto alegre,BA
+cust_02431,uniq_cust_02000,90720,belo horizonte,MG
+cust_02432,uniq_cust_02000,61628,porto alegre,BA
+cust_02433,uniq_cust_02000,62972,belo horizonte,MG
+cust_02434,uniq_cust_02000,26416,porto alegre,GO
+cust_02435,uniq_cust_02000,41895,porto alegre,PE
+cust_02436,uniq_cust_02000,21683,porto alegre,SC
+cust_02437,uniq_cust_02000,42398,rio de janeiro,RJ
+cust_02438,uniq_cust_02000,17230,belo horizonte,MG
+cust_02439,uniq_cust_02000,77580,porto alegre,PE
+cust_02440,uniq_cust_02000,32454,porto alegre,GO
+cust_02441,uniq_cust_02000,36608,belo horizonte,MG
+cust_02442,uniq_cust_02000,36262,belo horizonte,MG
+cust_02443,uniq_cust_02000,63992,belo horizonte,MG
+cust_02444,uniq_cust_02000,96800,belo horizonte,MG
+cust_02445,uniq_cust_02000,05190,porto alegre,GO
+cust_02446,uniq_cust_00264,50282,rio de janeiro,RJ
+cust_02447,uniq_cust_02000,43587,belo horizonte,MG
+cust_02448,uniq_cust_02000,72146,belo horizonte,MG
+cust_02449,uniq_cust_02000,74490,porto alegre,GO
+cust_02450,uniq_cust_02000,84047,porto alegre,PE
+cust_02451,uniq_cust_02000,31518,belo horizonte,MG
+cust_02452,uniq_cust_02000,89806,belo horizonte,MG
+cust_02453,uniq_cust_02000,06633,belo horizonte,MG
+cust_02454,uniq_cust_02000,57689,sao paulo,SP
+cust_02455,uniq_cust_02000,45597,porto alegre,GO
+cust_02456,uniq_cust_00152,31263,sao paulo,SP
+cust_02457,uniq_cust_02000,44876,belo horizonte,MG
+cust_02458,uniq_cust_02000,85701,porto alegre,GO
+cust_02459,uniq_cust_02000,91979,porto alegre,GO
+cust_02460,uniq_cust_00118,07285,belo horizonte,MG
+cust_02461,uniq_cust_02000,06359,sao paulo,SP
+cust_02462,uniq_cust_02000,42459,porto alegre,PE
+cust_02463,uniq_cust_02000,17879,sao paulo,SP
+cust_02464,uniq_cust_02000,15474,belo horizonte,MG
+cust_02465,uniq_cust_02000,97142,porto alegre,PE
+cust_02466,uniq_cust_02000,37465,rio de janeiro,RJ
+cust_02467,uniq_cust_02000,12437,porto alegre,PR
+cust_02468,uniq_cust_02000,90715,belo horizonte,MG
+cust_02469,uniq_cust_02000,66436,belo horizonte,MG
+cust_02470,uniq_cust_02000,79123,porto alegre,GO
+cust_02471,uniq_cust_02000,60745,porto alegre,SC
+cust_02472,uniq_cust_02000,81883,porto alegre,DF
+cust_02473,uniq_cust_02000,15219,porto alegre,PE
+cust_02474,uniq_cust_02000,16726,porto alegre,RS
+cust_02475,uniq_cust_02000,01227,porto alegre,RS
+cust_02476,uniq_cust_02000,99803,porto alegre,BA
+cust_02477,uniq_cust_02000,65430,belo horizonte,MG
+cust_02478,uniq_cust_02000,77377,porto alegre,GO
+cust_02479,uniq_cust_02000,62190,porto alegre,PE
+cust_02480,uniq_cust_02000,50584,porto alegre,GO
+cust_02481,uniq_cust_02000,19448,porto alegre,BA
+cust_02482,uniq_cust_02000,77915,belo horizonte,MG
+cust_02483,uniq_cust_02000,06274,sao paulo,SP
+cust_02484,uniq_cust_02000,38987,porto alegre,PR
+cust_02485,uniq_cust_02000,07275,belo horizonte,MG
+cust_02486,uniq_cust_02000,85119,sao paulo,SP
+cust_02487,uniq_cust_02000,63793,porto alegre,PE
+cust_02488,uniq_cust_02000,50558,sao paulo,SP
+cust_02489,uniq_cust_02000,73257,porto alegre,DF
+cust_02490,uniq_cust_02000,90840,sao paulo,SP
+cust_02491,uniq_cust_02000,88590,porto alegre,BA
+cust_02492,uniq_cust_02000,83001,rio de janeiro,RJ
+cust_02493,uniq_cust_02000,17662,belo horizonte,MG
+cust_02494,uniq_cust_02000,65934,sao paulo,SP
+cust_02495,uniq_cust_02000,87679,porto alegre,RS
+cust_02496,uniq_cust_02000,56528,belo horizonte,MG
+cust_02497,uniq_cust_02000,85255,porto alegre,GO
+cust_02498,uniq_cust_02000,13128,rio de janeiro,RJ
+cust_02499,uniq_cust_02000,56970,sao paulo,SP
+cust_02500,uniq_cust_02000,55946,rio de janeiro,RJ

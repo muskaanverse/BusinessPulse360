@@ -1,0 +1,6 @@
+customer_id,customer_unique_id,customer_city,customer_state,customer_zip_code_prefix
+CUST_001,UNIQ_101,sao paulo,SP,01310
+CUST_002,UNIQ_102,rio de janeiro,RJ,20040
+CUST_003,UNIQ_103,belo horizonte,MG,30130
+CUST_004,UNIQ_104,curitiba,PR,80010
+CUST_005,UNIQ_105,salvador,BA,40010

@@ -1,0 +1,7 @@
+product_id,product_category_name,product_weight_g,product_length_cm,product_height_cm,product_width_cm
+PROD_101,electronics,1200,25,15,10
+PROD_102,computers_accessories,450,18,8,12
+PROD_205,health_beauty,300,12,14,8
+PROD_308,furniture_decor,8500,60,40,40
+PROD_410,sports_leisure,950,30,20,15
+PROD_502,watches_gifts,220,10,8,8

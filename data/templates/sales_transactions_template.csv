@@ -1,0 +1,9 @@
+transaction_id,order_id,customer_id,transaction_date,product_id,product_category,unit_price,quantity,freight_cost,payment_type,customer_state,status
+TXN_1001,ORD_9001,CUST_501,2024-01-15 10:30:00,PROD_101,Electronics,149.99,1,15.00,credit_card,SP,delivered
+TXN_1002,ORD_9001,CUST_501,2024-01-15 10:30:00,PROD_102,Computers,45.50,2,10.00,credit_card,SP,delivered
+TXN_1003,ORD_9002,CUST_502,2024-01-16 14:15:00,PROD_205,Health & Beauty,89.00,1,12.50,boleto,RJ,delivered
+TXN_1004,ORD_9003,CUST_503,2024-01-17 09:45:00,PROD_308,Furniture,299.00,1,35.00,credit_card,MG,delivered
+TXN_1005,ORD_9004,CUST_504,2024-01-18 16:20:00,PROD_101,Electronics,149.99,1,15.00,debit_card,RS,delivered
+TXN_1006,ORD_9005,CUST_501,2024-02-05 11:10:00,PROD_410,Sports,75.25,1,14.00,credit_card,SP,delivered
+TXN_1007,ORD_9006,CUST_505,2024-02-06 18:00:00,PROD_502,Watches,199.90,1,18.00,voucher,PR,shipped
+TXN_1008,ORD_9007,CUST_506,2024-02-07 13:30:00,PROD_205,Health & Beauty,89.00,2,15.00,credit_card,BA,canceled

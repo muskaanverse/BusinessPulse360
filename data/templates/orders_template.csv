@@ -1,0 +1,7 @@
+order_id,customer_id,order_status,order_purchase_timestamp,order_delivered_customer_date,order_estimated_delivery_date,order_value,freight_value
+ORD_1001,CUST_001,delivered,2024-01-10 10:20:00,2024-01-16 15:40:00,2024-01-20 00:00:00,185.50,22.00
+ORD_1002,CUST_002,delivered,2024-01-11 11:45:00,2024-01-22 17:10:00,2024-01-19 00:00:00,320.00,34.50
+ORD_1003,CUST_003,delivered,2024-01-12 16:30:00,2024-01-18 12:00:00,2024-01-25 00:00:00,64.90,14.20
+ORD_1004,CUST_001,delivered,2024-02-14 09:15:00,2024-02-19 14:30:00,2024-02-23 00:00:00,210.00,18.00
+ORD_1005,CUST_004,shipped,2024-02-15 13:00:00,,,2024-02-28 00:00:00,129.99,16.50
+ORD_1006,CUST_005,canceled,2024-02-16 18:20:00,,,2024-02-27 00:00:00,89.50,15.00
